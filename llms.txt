@@ -26,7 +26,7 @@ Available for keynotes, panels, and podcasts on two tracks:
 - Past talk: Red Hat Customer Convergence, Raleigh NC (systemd as a feature)
 
 ## Consulting & Advisory
-Bryan is open to consulting and advisory engagements focused on AI-powered cloud security: security automation, AI security agents, vulnerability management, least privilege, secret scanning, and compliance automation (SOC 2, GDPR, FedRAMP, NIST 800-53). Best first contact is the website contact page or LinkedIn.
+Bryan offers independent secure AI adoption and scoped AI agent implementation for small and midsize businesses: an AI Readiness & Security Review, a separately commissioned Secure AI Agent Pilot, and Team Training & Handoff. Candidate workflows include internal research over approved documents, document processing, reporting, and draft preparation. The focus is data boundaries, least privilege, human approvals, testing, and accountable handoff—not unrestricted autonomous systems or guaranteed savings. See https://bryantotty.com/consulting.html; inquiries use the existing website contact page. Engagement scope, access, deliverables, and fee are agreed before work begins.
 
 ## Creative Studio
 - Music: independent recording artist as RED T7GER (current rap-rock and EDM crossover) and B. Totty (legacy hip hop). Vocalist first, plus music production, mixing and mastering, and multiple instruments. Distributed via UnitedMasters. Site: redt7ger.com
@@ -61,6 +61,7 @@ Azure, AWS, Docker, Kubernetes, Python, PowerShell, Bash, KQL, Linux, SELinux, G
 - [About](https://bryantotty.com/about.html): Bryan Totty: Microsoft Security Engineer building AI security automation for Azure, with 14+ years across IBM, Red Hat, and Meta. Trader, artist, HBS alum.
 - [Projects](https://bryantotty.com/projects.html): Bryan Totty's projects spanning AI security automation, AI-powered dashboards, Solana NFT development, IBM hardware R&D, and more.
 - [Creative Studio](https://bryantotty.com/creative.html): Explore Bryan Totty's Creative Studio: Totty Music LLC, RED T7GER, artist marketing services, RED T7GER Unlimited apparel, album art, and brand identity systems.
+- [AI Consulting](https://bryantotty.com/consulting.html): Secure AI adoption and scoped AI agent implementation for small and midsize businesses. Readiness reviews, controlled workflow pilots, and team training with Bryan Totty.
 - [Speaking](https://bryantotty.com/speaking.html): Bryan Totty speaks on cloud security, AI, creative entrepreneurship, self-mastery, and modern social dynamics. Available for keynotes, panels, podcasts, and workshops.
 - [Blog](https://bryantotty.com/blog.html): Bryan Totty's blog covering cloud security, cryptocurrency, web development, Harvard Business School, and tech industry insights.
 - [Contact](https://bryantotty.com/contact.html): Get in touch with Bryan Totty. Security Engineer at Microsoft, AI builder, investor, and musician. Available for cloud and AI security consulting and advisory.

@@ -25,6 +25,7 @@ Design & Art
 Brand Identity
 Speaking
 EXPLORE
+AI CONSULTING
 PROJECTS
 CREATIVE
 SPEAKING
@@ -145,7 +146,7 @@ SEE SPEAKING TOPICS
 # Projects - Bryan Totty | Tech, Crypto, Hardware, AI
 
 URL: https://bryantotty.com/projects.html
-Updated: 2026-09-23
+Updated: 2026-09-24
 Summary: Bryan Totty's projects spanning AI security automation, AI-powered dashboards, Solana NFT development, IBM hardware R&D, and more.
 
 Builds · experiments · shipped work
@@ -382,6 +383,141 @@ Earlier hip-hop identity. Maintained for catalog, fans, and longstanding social 
 New creative ventures, collaborations, and brand experiments. Reserved space for what comes next.
 Interested in collaborating on creative work?
 CONTACT FOR COLLAB
+
+---
+
+# Secure AI Adoption & AI Agent Implementation
+
+URL: https://bryantotty.com/consulting.html
+Updated: 2026-12-03
+Summary: Secure AI adoption and scoped AI agent implementation for small and midsize businesses. Readiness reviews, controlled workflow pilots, and team training with Bryan Totty.
+
+Secure AI adoption & AI agent implementation
+
+## Put AI agents to work.
+With security built in.
+I help small and midsize businesses choose useful AI workflows, connect the right tools, and put practical safeguards around business data, permissions, and automated actions—from readiness review to a scoped pilot and team handoff.
+DISCUSS YOUR AI WORKFLOW ↗
+Explore the review-to-pilot process ↓
+For owner-led businesses, agencies, and growing service teams without an in-house security lead.
+[Image: Bryan Totty, independent AI and cybersecurity advisor]
+Bryan Totty Cloud security engineer · AI builder
+MIAMI, FL
+REMOTE CONSULTING
+Experience across
+enterprise technology
+Microsoft Meta Red Hat IBM
+Independent consulting by Bryan Totty. Company names reflect professional background.
+01 / The decisions ahead
+
+## AI is changing how you work.
+Start with what you can control.
+Start with one useful business task—not a promise to automate everything. Decide what the AI needs to do, what information it can use, and where a person stays in control. Then test whether the workflow is worth adopting.
+01
+
+### “Our team is already using AI.”
+Decide which tools and uses are appropriate, what information stays out, and when a person needs to check the result. Turn informal habits into practical guidance.
+02
+
+### “We want to try an AI agent.”
+Choose a bounded task such as internal research, document processing, reporting, or draft preparation. Scope the connections and permissions before implementing a controlled pilot.
+03
+
+### “We need to trust the handoff.”
+Test normal use and failure cases. Document approval steps, logs, ownership, and how to stop the workflow or revoke access. Give your team practical operating instructions—not just a demo.
+02 / From readiness to implementation
+
+## Review the risks.
+Pilot the useful work.
+Start with a readiness review, move into a scoped AI agent pilot when there is a good fit, and equip your team to operate it. Each phase is a separate decision, with scope, access, deliverables, and fee agreed before work begins.
+01 / Define the starting point
+
+### AI Readiness & Security Review
+Identify a useful workflow, review how your team already uses AI, and map the data, tools, and access involved. You receive observed gaps, practical priorities, and a recommendation on whether a pilot makes sense—not a comprehensive assessment of every system.
+- AI tools, approved uses, and sensitive-data boundaries
+- Connected assistants, permissions, and human approvals
+- Account security and administrator access
+- Pilot success criteria, accountable owners, and stop conditions
+DISCUSS A READINESS REVIEW ↗
+Work with your existing IT provider—not around them. No system access without written authorization. The review does not include implementation; a pilot or configuration change requires its own agreed scope and approval.
+Example deliverable / Illustrative only
+
+### What the review makes clear.
+- Set a boundary for client information Action: document what can enter approved AI tools.
+Suggested owner: business lead · Evidence: approved team policy.
+- Check what connected assistants can do Action: review permissions and require approval for consequential changes.
+Suggested owner: IT lead · Evidence: reviewed access and approval settings.
+- Define a useful, testable pilot Action: choose one task, a quality baseline, and a stop condition.
+Suggested owner: workflow lead · Evidence: agreed pilot acceptance criteria.
+Sample format—not client findings, a completed assessment, or a claim about your business.
+
+### 02 / Secure AI Agent Pilot
+Implement one bounded workflow using tools and integrations we have assessed as a fit. Limit access, require human approval for consequential actions, and test output quality, failure handling, and revocation before any wider rollout.
+Discuss an AI pilot ↗
+
+### 03 / Team Training & Handoff
+Give your team operating instructions, known limitations, approval responsibilities, and a stop-and-recover procedure. Agree who maintains the workflow and what support, if any, is included after handoff.
+Plan a team handoff ↗
+A decision brief What was reviewed, what was found, and what still needs validation—in plain English.
+A tested pilot, if commissioned A scoped workflow, documented permissions, test results, and limitations—not an unchecked autonomous system.
+A practical handoff Operating guidance for the agreed phase, named owners, and next steps for your team or IT provider.
+
+### Team AI security workshop
+Practical guidance on safe AI use, sensitive information, verification habits, and when to escalate a concern.
+Discuss a workshop ↗
+
+### Focused advisory session
+Work through a specific tool, access decision, or security question before you commit to a wider project.
+Ask about advisory ↗
+03 / The experience behind the advice
+
+## Security experience.
+Hands-on automation.
+I’m Bryan Totty, a security operations engineer with a background in cloud security, enterprise Linux, risk assessment, and technical security programs. My background includes Python and PowerShell automation, API integrations, data-flow analysis, and control validation.
+I also design AI-assisted workflows, reusable agent instructions, and approval gates. That combination shapes the service: connect useful automation to clear data boundaries, least-privilege access, human oversight, and evidence that the agreed controls work.
+Read my professional background ↗
+Microsoft Cloud security engineering and security automation.
+Meta Enterprise security program management.
+Red Hat Linux security, technical support, and security program leadership.
+IBM Server test engineering and infrastructure R&D.
+Illustrative workflow—not a client case study
+
+### From approved documents to a reviewable draft.
+- Read only the agreed source material An assistant works with a limited set of approved documents—not unrestricted access to every shared file.
+- Prepare a draft with source references A person checks accuracy and sensitive information. Source documents are treated as data, not instructions to expand access or take action.
+- Keep publishing under human control No automatic external sending. Test access limits, unexpected instructions, missing sources, and the stop/revocation procedure.
+An example to discuss and validate—not a deployed client solution, measured result, or guarantee that AI output is correct.
+Planning for 2027? Start with an inventory of your AI tools, an accountable owner for each, and clear rules for data and approvals. Build a plan you can revisit as your tools and business change—not a promise to predict every new threat.
+04 / Before we talk
+
+## A few useful answers.
+Clear expectations matter as much as technical depth.
+Is this right for a business without a security team? That’s the intended fit: owner-led businesses, agencies, and service teams using cloud software and AI without an in-house security lead. We start by checking whether your question fits my experience. Highly regulated or specialized needs may call for additional expertise.
+What if we already have an IT provider? Keep them involved. I can help frame priorities and questions, review the agreed evidence with them, and translate recommendations into a plan they can implement. This is not a replacement help desk or managed IT service.
+Is this a penetration test or compliance certification? No. The readiness review is an advisory engagement, not an audit opinion, penetration test, certification, or guarantee against a breach. Relevant guidance can inform the review; a checklist alone does not establish compliance.
+Can you help with ChatGPT, Copilot, or AI agents? We can scope a review of how your team uses those tools, what data they handle, and what connected capabilities they have. Permissions, human approvals, and sensitive-data boundaries are the focus. Advice depends on your actual configuration and use case—not the product name alone.
+What is agentic AI security? Generative AI creates content; an AI agent can also use tools to carry out steps in a workflow. Agentic AI security means controlling what the agent can access and do: limiting permissions, protecting sensitive data, handling untrusted inputs, checking outputs, and requiring approval for consequential actions. Safeguards need to be enforced by the surrounding tools and systems—not only written into a prompt.
+Do you implement agents or only advise? Both, within an agreed scope. A readiness review can lead to a separately commissioned pilot for a specific workflow. We confirm platform fit, integration requirements, access, test criteria, and delivery capacity first. I do not promise support for every AI platform or offer unrestricted autonomous deployments, advanced AI red teaming, or custom model training.
+Which AI workflows are a good starting point? Internal research over approved documents, document processing, recurring reporting, and draft preparation are useful candidates to evaluate. Start with limited permissions and human review. Autonomous payments, unrestricted email sending, and high-impact decisions are not the default starting point. A pilot tests usefulness and limitations; it does not guarantee savings or replace accountable staff.
+What does an engagement cost? We first establish the question, the systems in scope, and the deliverables. You receive an agreed scope and fee before work starts. There is no automatic retainer, and follow-up work is a separate decision.
+What guidance informs the review? Practical starting points include NIST’s small-business cybersecurity guidance (https://www.nist.gov/itl/smallbusinesscyber/cybersecurity-basics) and OWASP’s guidance on excessive AI permissions and autonomy (https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). The review applies relevant principles to your actual tools and business—not a claim of certification or endorsement.
+Do you offer emergency incident response? No. This service is for planned readiness, education, and advisory work—not continuous monitoring or emergency response. If you suspect an active compromise, use your established incident-response provider or emergency IT support rather than a website inquiry.
+05 / Start a conversation
+
+## What could AI help
+your team get done?
+Tell me about one task you want to improve, the tools you already use, and what needs to stay under human control. You don’t need a technical brief or a finished security plan.
+- First: check the workflow and technical fit.
+- Next: agree on the phase, safeguards, and deliverables.
+- Then: decide whether to commission the work.
+Start with one workflow
+
+### A useful first conversation.
+- What would you like to improve? Describe the task and what a useful result would look like.
+- What tools does your team use? Share product names and high-level context—not account credentials or private documents.
+- What needs a person’s approval? Flag actions, data, or decisions that must stay under human control.
+DISCUSS YOUR AI WORKFLOW ↗
+Continue to my contact page with Business / advisory selected. Keep your message high-level: no passwords, customer records, confidential documents, or active-incident details. Read the privacy policy and consulting terms .
 
 ---
 

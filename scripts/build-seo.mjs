@@ -11,9 +11,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://bryantotty.com';
 const CHECK_ONLY = process.argv.includes('--check');
-const CORE = ['index.html', 'about.html', 'projects.html', 'creative.html', 'speaking.html', 'blog.html', 'contact.html', 'privacy.html'];
+const CORE = ['index.html', 'about.html', 'projects.html', 'creative.html', 'consulting.html', 'speaking.html', 'blog.html', 'contact.html', 'privacy.html'];
 const SECTIONS = { blog: { name: 'Blog', index: 'blog.html' }, projects: { name: 'Projects', index: 'projects.html' } };
-const CORE_NAMES = { 'index.html': 'Home', 'about.html': 'About', 'projects.html': 'Projects', 'creative.html': 'Creative Studio', 'speaking.html': 'Speaking', 'blog.html': 'Blog', 'contact.html': 'Contact', 'privacy.html': 'Privacy Policy' };
+const CORE_NAMES = { 'index.html': 'Home', 'about.html': 'About', 'projects.html': 'Projects', 'creative.html': 'Creative Studio', 'consulting.html': 'AI Consulting', 'speaking.html': 'Speaking', 'blog.html': 'Blog', 'contact.html': 'Contact', 'privacy.html': 'Privacy Policy' };
 const BC_START = '<!-- seo:breadcrumbs -->';
 const BC_END = '<!-- /seo:breadcrumbs -->';
 
