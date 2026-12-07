@@ -23,5 +23,5 @@
             toggle.focus();
         }
     });
-    window.matchMedia('(min-width: 768px)').addEventListener('change', closeMenu);
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', closeMenu);
 })();

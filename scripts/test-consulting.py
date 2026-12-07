@@ -58,7 +58,38 @@ class ConsultingReleaseTests(unittest.TestCase):
             actual = re.search(pattern, page, re.S)
             expected = re.search(pattern, home, re.S)
             assert actual is not None and expected is not None
-            self.assertEqual(actual.group(), expected.group())
+            # Same markup as the homepage except for which link shows the active (bright) state.
+            normalize = lambda s: re.sub(r'class="text-white(?:/80)? ', 'class="', s)
+            self.assertEqual(normalize(actual.group()), normalize(expected.group()))
+
+    def test_consulting_is_in_every_page_header_mobile_menu_and_footer(self):
+        pages = sorted(ROOT.glob('*.html')) + sorted((ROOT / 'blog').glob('*.html')) + sorted((ROOT / 'projects').glob('*.html'))
+        self.assertGreater(len(pages), 15)
+        for path in pages:
+            text = path.read_text()
+            prefix = '../' if path.parent != ROOT else ''
+            href = f'href="{prefix}consulting.html"'
+            nav = re.search(r'<nav\b.*?</nav>', text, re.S)
+            footer = re.search(r'<footer\b.*?</footer>', text, re.S)
+            with self.subTest(page=str(path.relative_to(ROOT))):
+                assert nav is not None and footer is not None
+                self.assertEqual(nav.group().count(href), 2, 'desktop header and mobile menu')
+                self.assertEqual(footer.group().count(href), 1, 'footer')
+                # The 8-item desktop nav needs >=1024px; tablets use the hamburger menu.
+                self.assertIn('class="hidden lg:flex gap-8', nav.group())
+                self.assertIn('class="lg:hidden text-white"', nav.group())
+                self.assertIn('class="hidden lg:hidden border-t', nav.group())
+                self.assertNotRegex(nav.group(), r'\bmd:(?:flex|hidden)\b')
+                # Consulting sits directly after Creative everywhere.
+                for region in (nav.group(), footer.group()):
+                    self.assertRegex(region, rf'{prefix}creative\.html"[^>]*>Creative</a>\s*<a {re.escape(href)}[^>]*>Consulting</a>')
+
+    def test_active_state_marks_current_page_only(self):
+        nav = re.search(r"<nav\b.*?</nav>", self.page.read_text(), re.S).group()  # type: ignore[union-attr]
+        self.assertIn('<a href="consulting.html" class="text-white hover:text-glow transition-colors duration-300">Consulting</a>', nav)
+        self.assertIn('<a href="/" class="text-white/80 hover:text-glow transition-colors duration-300">Home</a>', nav)
+        creative = re.search(r'<nav\b.*?</nav>', (ROOT / 'creative.html').read_text(), re.S).group()
+        self.assertNotRegex(creative, r'consulting\.html" class="text-white ')
 
     def test_metadata_assets_fragments_and_service_data(self):
         text = self.page.read_text()

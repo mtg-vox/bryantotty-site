@@ -985,10 +985,10 @@ main, section, footer, nav {
 }
 
 /* ============================================================
-   NAV: tighter spacing now that we have 7 nav items
+   NAV: tighter spacing for the 8-item desktop nav (shown from 1024px)
    ============================================================ */
-@media (min-width: 768px) {
-    nav .md\:flex.gap-8 {
+@media (min-width: 1024px) {
+    nav .lg\:flex.gap-8 {
         gap: 1.4rem;
     }
 }
@@ -1023,3 +1023,19 @@ main, section, footer, nav {
     background: rgba(255, 46, 136, 0.05);
 }
 
+
+/* ============================================================
+   HOME HERO: fit phones narrower than 390px (iPhone SE / mini,
+   small Android). The 48px headline and fixed 320px portrait
+   previously pushed the page sideways.
+   ============================================================ */
+@media (max-width: 389px) {
+    h1.text-5xl.tracking-tighter.leading-\[0\.9\] {
+        font-size: 11.5vw;
+    }
+    .hero-image-wrapper {
+        width: min(320px, 100%);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+}
