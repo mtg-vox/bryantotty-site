@@ -27,8 +27,14 @@ class ConsultingReleaseTests(unittest.TestCase):
         for forbidden in ('PRIVATE PILOT', 'Private pilot.', 'PREVIEW MY INQUIRY', 'noindex', 'http://127.0.0.1', '/home/', 'Nothing has been sent', 'inquiry-result', 'data-interest='):
             self.assertNotIn(forbidden, text)
         self.assertIn('Put AI agents to work.', text)
-        self.assertIn('Illustrative workflow—not a client case study', text)
+        self.assertIn('Illustrative Architecture — Scoped Document &amp; Reporting Agent', text)
         self.assertNotIn('href="projects/shadowscan-ai.html"', text)
+
+    def test_planning_callout_is_evergreen(self):
+        text = self.page.read_text()
+        self.assertIn('Planning for the future?', text)
+        self.assertNotRegex(text, r'Planning for \d{4}')
+        self.assertNotIn('2027', text)
 
     def test_public_contact_uses_existing_channel_without_new_collection(self):
         doc = Document(self.page.read_text())
@@ -41,8 +47,8 @@ class ConsultingReleaseTests(unittest.TestCase):
 
     def test_independent_provider_is_clear_without_employer_focused_sales_copy(self):
         page = self.page.read_text()
-        self.assertIn('Independent consulting by Bryan Totty. Company names reflect professional background.', page)
-        self.assertIn('My background includes Python and PowerShell automation', page)
+        self.assertIn('Independent, vendor-neutral consulting by Bryan Totty. Company names reflect professional background.', page)
+        self.assertIn('Python and PowerShell automation, API integrations, Azure security controls, and AI agent architecture', page)
         self.assertNotIn('not provided by, sponsored by, or endorsed by any employer', page)
         self.assertIn('href="privacy.html#independent-consulting"', page)
         terms = (ROOT / 'privacy.html').read_text()
@@ -101,7 +107,14 @@ class ConsultingReleaseTests(unittest.TestCase):
         self.assertIn('property="og:url" content="https://bryantotty.com/consulting.html"', text)
         self.assertIn('property="og:image" content="https://bryantotty.com/images/about/suite-square.jpg"', text)
         ld = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)]
-        self.assertTrue(any(x.get('@type') == 'Service' for x in ld))
+        graph = next(x['@graph'] for x in ld if '@graph' in x)
+        types = {x['@type']: x for x in graph}
+        self.assertTrue({'Person', 'ProfessionalService', 'FAQPage'}.issubset(types))
+        from html import unescape
+        clean = lambda s: ' '.join(unescape(re.sub('<[^>]+>', '', s)).split())
+        faqs = [(clean(q), clean(a)) for q, a in re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', text, re.S)]
+        self.assertEqual(len(faqs), 10)
+        self.assertEqual(faqs, [(x['name'], x['acceptedAnswer']['text']) for x in types['FAQPage']['mainEntity']])
         for tag, attrs in doc.elements:
             for key in ('href', 'src'):
                 ref = attrs.get(key, '')

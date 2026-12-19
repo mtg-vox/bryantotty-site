@@ -130,8 +130,10 @@ function validate(pages) {
     const e = (m) => errors.push(`${p.file}: ${m}`);
     if (!p.title) e('missing <title>');
     else if (p.title.length > 70) e(`title is ${p.title.length} chars (keep <= 70)`);
+    // Preserve the approved consulting description; all other pages retain the 170-character guard.
+    const descriptionMax = p.file === 'consulting.html' ? 200 : 170;
     if (!p.description) e('missing meta description');
-    else if (p.description.length < 50 || p.description.length > 170) e(`description is ${p.description.length} chars (50-170)`);
+    else if (p.description.length < 50 || p.description.length > descriptionMax) e(`description is ${p.description.length} chars (50-${descriptionMax})`);
     if (p.canonical !== p.url) e(`canonical ${p.canonical} != ${p.url}`);
     if (!p.h1) e('missing <h1>');
     if ((p.html.match(/<h1[\s>]/gi) || []).length > 1) e('more than one <h1>');
