@@ -1,0 +1,42 @@
+/* Creative and Blog: approved stronger borders, scoped to each page. */
+.blog-page main a.card {
+ border:2px solid rgba(255,255,255,.32);
+}
+.blog-page main a.card:is(:hover,:focus-visible) {
+ border-color:rgba(200,16,46,.9)!important;
+}
+.creative-page main [class*="studio-card-"] { --card-border-rgb:255,255,255; }
+.creative-page main .studio-card-red { --card-border-rgb:200,16,46; }
+.creative-page main .studio-card-gold { --card-border-rgb:247,201,72; }
+.creative-page main .studio-card-pink { --card-border-rgb:255,46,136; }
+.creative-page main .studio-card-cyan { --card-border-rgb:0,240,255; }
+.creative-page main .studio-card-purple { --card-border-rgb:157,78,221; }
+.creative-page main [class*="studio-card-"] {
+ border:2px solid rgba(var(--card-border-rgb),.6);
+ border-left:3px solid rgb(var(--card-border-rgb));
+}
+.creative-page main :is(figure,article.border,.merch-card) {
+ border:2px solid rgba(255,255,255,.32);
+}
+.creative-page #music :is(figure,article.border) {
+ border-color:rgba(239,68,68,.55);
+}
+.creative-page :is(.fashion-feature-art,.fashion-supporting-art,.fashion-categories) {
+ border:2px solid rgba(255,46,136,.55);
+}
+.creative-page main div[class*="border-l-2"] {
+ border:2px solid rgba(239,68,68,.55);
+ border-left-width:3px;
+}
+.creative-page main div[class*="border-pink-500/40"] {
+ border-color:rgba(236,72,153,.55);
+}
+.creative-page main a[class*="studio-card-"]:is(:hover,:focus-visible) {
+ border-color:rgba(var(--card-border-rgb),.95);
+}
+.creative-page .merch-card:is(:hover,:focus-visible) {
+ border-color:rgba(200,16,46,.9);
+}
+:is(.creative-page,.blog-page) main a:focus-visible {
+ outline:2px solid white;outline-offset:4px;
+}

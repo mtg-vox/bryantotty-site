@@ -146,7 +146,7 @@ SEE SPEAKING TOPICS
 # Projects - Bryan Totty | Tech, Crypto, Hardware, AI
 
 URL: https://bryantotty.com/projects.html
-Updated: 2026-12-07
+Updated: 2026-12-19
 Summary: Bryan Totty's projects spanning AI security automation, AI-powered dashboards, Solana NFT development, IBM hardware R&D, and more.
 
 Builds · experiments · shipped work
