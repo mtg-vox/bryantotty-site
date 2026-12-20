@@ -393,6 +393,20 @@ main, section, footer, nav {
     border-color: rgba(200, 16, 46, 0.15) !important;
 }
 
+/* --- Project gallery: stronger boundaries in the existing palette --- */
+.projects-page main a.card {
+    border: 2px solid rgba(255, 255, 255, 0.32);
+}
+.projects-page main a.card:hover,
+.projects-page main a.card:focus-visible {
+    /* Override the shared card hover rule without changing other pages. */
+    border-color: rgba(200, 16, 46, 0.9) !important;
+}
+.projects-page main a.card:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
 /* --- Section reveal animation --- */
 .reveal {
     opacity: 0;
