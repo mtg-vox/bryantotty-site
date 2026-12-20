@@ -201,7 +201,7 @@ START A CONVERSATION
 # Creative Studio | Bryan Totty - Music, Artist Marketing, Fashion
 
 URL: https://bryantotty.com/creative.html
-Updated: 2026-12-07
+Updated: 2026-12-19
 Summary: Explore Bryan Totty's Creative Studio: Totty Music LLC, RED T7GER, artist marketing services, RED T7GER Unlimited apparel, album art, and brand identity systems.
 
 Music · Fashion · Design · Brand
@@ -389,7 +389,7 @@ CONTACT FOR COLLAB
 # Independent AI Security & Agent Governance Consulting
 
 URL: https://bryantotty.com/consulting.html
-Updated: 2026-12-18
+Updated: 2026-12-19
 Summary: Independent AI security and agent governance consulting by Bryan Totty. Readiness reviews, hardened AI agent pilots, and fractional advisory for mid-market, Microsoft/Azure, and regulated teams.
 
 INDEPENDENT AI SECURITY & AGENT GOVERNANCE
@@ -604,7 +604,7 @@ REQUEST A TALK
 # Blog - Bryan Totty | Cloud Security, Crypto, Web Development
 
 URL: https://bryantotty.com/blog.html
-Updated: 2026-12-07
+Updated: 2026-12-19
 Summary: Bryan Totty's blog covering cloud security, cryptocurrency, web development, Harvard Business School, and tech industry insights.
 
 Field notes · long-form · lessons learned

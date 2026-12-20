@@ -1,0 +1,72 @@
+/* Consulting: approved legibility improvements; existing copy and brand preserved. */
+.consulting main {
+ --consult-muted:#d0cdd4;
+ --consult-border:rgba(255,255,255,.28);
+}
+.consulting :is(.review-panel,.deliverable) {
+ border:2px solid rgba(255,255,255,.32);
+ border-radius:8px;
+}
+.consulting .review-panel {
+ border-color:rgba(200,16,46,.65);
+ background:#120d10;
+}
+.consulting :is(.problem-list,.secondary-offers) {
+ display:grid;
+ gap:16px;
+ border-top:0;
+}
+.consulting :is(.problem-row,.offer-row) {
+ padding:24px;
+ border:2px solid rgba(255,255,255,.28);
+ border-radius:8px;
+ background:rgba(255,255,255,.025);
+}
+.consulting .output-list > div {
+ padding:20px;
+ border:2px solid rgba(255,255,255,.28);
+ border-radius:8px;
+ background:rgba(255,255,255,.025);
+}
+.consulting .faq {
+ display:grid;
+ gap:12px;
+ max-width:900px;
+}
+.consulting details {
+ border:2px solid rgba(255,255,255,.28);
+ border-radius:8px;
+ padding-inline:20px;
+ background:rgba(255,255,255,.025);
+}
+.consulting details[open] {
+ border-color:rgba(200,16,46,.7);
+}
+.consulting .section {border-bottom-width:2px;}
+.consulting .experience-band {border-top-width:2px;border-bottom-width:2px;}
+.consulting :is(.career-list > div,.deliverable li,.expectations li) {
+ border-color:rgba(255,255,255,.23);
+}
+.consulting :is(.problem-row p,.offer-row p,.review-panel p,.output-list p,.career-list dd,.readiness-note p,.expectations,.scope-list,details p) {
+ font-size:16px;
+ line-height:1.8;
+}
+.consulting :is(.section-heading p:not(.section-index),.expertise-copy p,.inquiry-copy p) {
+ font-size:17px;
+ line-height:1.8;
+}
+.consulting .deliverable li strong {font-size:15px;line-height:1.55;}
+.consulting .deliverable li span {font-size:14px;line-height:1.8;color:#d0c9d6;}
+.consulting :is(.output-list strong,.career-list dt) {font-size:16px;}
+.consulting :is(.hero-note,.portrait-role,.band-disclaimer) {font-size:14px;}
+.consulting .process-note {font-size:13px!important;line-height:1.8;}
+.consulting .deliverable .document-label {font-size:11px;}
+.consulting summary {font-size:17px;line-height:1.55;}
+.consulting .portrait-photo {border:2px solid rgba(255,255,255,.32);}
+@media (max-width:800px) {
+ .consulting :is(.problem-row,.offer-row) {padding:20px;}
+ .consulting .problem-row {grid-template-columns:22px minmax(0,1fr);gap:10px;}
+ .consulting .review-panel {padding:20px;}
+ .consulting .deliverable {padding:18px;}
+ .consulting details {padding-inline:16px;}
+}
