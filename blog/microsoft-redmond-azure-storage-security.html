@@ -46,9 +46,9 @@
         .az-title { background: linear-gradient(95deg, #fff 0%, var(--az-cyan) 55%, var(--az-blue) 100%);
             -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .az-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--az-cyan); margin-bottom: 12px; }
-        .az-frame { border-radius: 8px; overflow: hidden; border: 1px solid rgba(80,230,255,0.3); box-shadow: 0 0 40px rgba(0,120,212,0.15); background: #0b0f14; }
+        .az-frame { border-radius: 8px; overflow: hidden; border: 2px solid rgba(80,230,255, 0.6); box-shadow: 0 0 40px rgba(0,120,212,0.15); background: #0b0f14; }
         .az-frame img { display: block; width: 100%; height: auto; }
-        .az-card { border: 1px solid rgba(80,230,255,0.25); border-left: 3px solid var(--az-blue); background: rgba(0,120,212,0.04); border-radius: 8px; padding: 20px 22px; }
+        .az-card { border: 2px solid rgba(80,230,255, 0.6); border-left: 3px solid var(--az-blue); background: rgba(0,120,212,0.04); border-radius: 8px; padding: 20px 22px; }
         .az-card h3 { color: #fff; font-weight: 600; margin-bottom: 6px; }
         .az-link { color: var(--az-cyan); text-decoration: underline; text-decoration-color: rgba(80,230,255,0.4); text-underline-offset: 4px; }
         .az-link:hover { color: #fff; }
@@ -60,7 +60,7 @@
     <!-- /seo:breadcrumbs -->
     <link rel="alternate" type="application/rss+xml" title="Bryan Totty Blog" href="https://bryantotty.com/feed.xml">
 </head>
-<body class="bg-dark text-white font-['Inter'] min-h-screen">
+<body class="blog-detail bg-dark text-white font-['Inter'] min-h-screen">
     <div class="az-sky" aria-hidden="true"></div>
     <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-xl border-b border-white/5">
         <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
@@ -95,7 +95,7 @@
 
     <main class="pt-28 pb-24 px-6 relative">
         <article class="max-w-3xl mx-auto relative">
-            <a href="../blog.html" class="text-white/40 hover:text-glow text-sm mb-8 inline-block transition-colors">&larr; Back to Blog</a>
+            <a href="../blog.html" class="return-link">&larr; Back to Blog</a>
 
             <div class="flex justify-center mb-6">
                 <div class="az-eyebrow">

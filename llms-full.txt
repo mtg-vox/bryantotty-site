@@ -37,7 +37,7 @@ SPEAKING
 # About Bryan Totty - Security Leader, AI Builder, Musician
 
 URL: https://bryantotty.com/about.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Bryan Totty: Microsoft Security Engineer building AI security automation for Azure, with 14+ years across IBM, Red Hat, and Meta. Trader, artist, HBS alum.
 
 Cybersecurity · AI · Music · Markets
@@ -522,7 +522,7 @@ Independent consulting by Bryan Totty. Continue to my contact page with Business
 # Speaking - Bryan Totty | Tech, AI, Self-Mastery, Social Dynamics
 
 URL: https://bryantotty.com/speaking.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Bryan Totty speaks on cloud security, AI, creative entrepreneurship, self-mastery, and modern social dynamics. Available for keynotes, panels, podcasts, and workshops.
 
 Available for keynotes · panels · podcasts
@@ -677,7 +677,7 @@ GET IN TOUCH
 # Contact Bryan Totty - Security Leader, AI Builder
 
 URL: https://bryantotty.com/contact.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Get in touch with Bryan Totty. Security Engineer at Microsoft, AI builder, investor, and musician. Available for cloud and AI security consulting and advisory.
 
 ## CONTACT
@@ -709,7 +709,7 @@ linkedin.com/in/bryantotty
 
 URL: https://bryantotty.com/blog/microsoft-redmond-azure-storage-security.html
 Published: 2026-09-23
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: A week at Microsoft's Redmond campus with the Azure Storage security team on AI security, automation, emerging threats, and cloud security metrics.
 
 ← Back to Blog
@@ -771,7 +771,7 @@ Views are my own and do not represent Microsoft.
 
 URL: https://bryantotty.com/blog/getting-started-ethereum.html
 Published: 2023-02-12
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Notes and resources for getting started in Ethereum development: tools, courses, and community links.
 
 ← Back to Blog
@@ -890,7 +890,7 @@ More posts →
 
 URL: https://bryantotty.com/blog/harvard-hbx-core.html
 Published: 2023-02-12
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Honest review of Harvard's HBX CORe (Business Analytics, Economics, Financial Accounting). What it costs in time and how to actually pass.
 
 ← Back to Blog
@@ -985,7 +985,7 @@ More posts →
 
 URL: https://bryantotty.com/blog/mouse-and-keyboard.html
 Published: 2023-02-12
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Thoughts on whether you need a new mouse and keyboard for productivity and gaming.
 
 ← Back to Blog
@@ -1046,7 +1046,7 @@ More posts →
 
 URL: https://bryantotty.com/blog/web-development-journey.html
 Published: 2023-02-12
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Documenting my web development journey: from early experiments to building modern websites.
 
 ← Back to Blog
@@ -1125,7 +1125,7 @@ More posts →
 
 URL: https://bryantotty.com/blog/working-nft-miami.html
 Published: 2023-02-12
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Working the first ever Miami NFT Week event in Miami, FL 2022: contacts, experiences, and takeaways.
 
 ← Back to Blog
@@ -1182,7 +1182,7 @@ More posts →
 # Artist Growth OS - AI Command Center for Musicians
 
 URL: https://bryantotty.com/projects/artist-growth-os.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Multi-platform Growth OS for independent artists. Meta Ads, smart links, distribution, streaming, social, and booking unified in one AI agent.
 
 ← Back to Projects
@@ -1313,7 +1313,7 @@ YouTube
 # Housing Decision Agent - Personal Housing AI
 
 URL: https://bryantotty.com/projects/housing-decision-agent.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Open-source, private AI housing assistant that compares apartments, condos, and houses against your budget, commute, deal-breakers, and your current home.
 
 ← Back to Projects
@@ -1427,7 +1427,7 @@ CONTACT BRYAN
 # IBM PureFlex System
 
 URL: https://bryantotty.com/projects/ibm-pureflex.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: IBM PureFlex System: hardware research and development work on IBM's integrated infrastructure platform.
 
 ← Back to Projects
@@ -1496,7 +1496,7 @@ More projects →
 # NFT Project on Solana
 
 URL: https://bryantotty.com/projects/nft-solana.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Miami Hack Week 2022: customizable NFT minting platform on the Solana blockchain with creator-defined templates.
 
 ← Back to Projects
@@ -1550,7 +1550,7 @@ More projects →
 # ShadowScan AI - Website Risk Scanner
 
 URL: https://bryantotty.com/projects/shadowscan-ai.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: ShadowScan AI: an AI-powered website risk scanner that translates technical findings into business-impact reports for non-technical owners.
 
 ← Back to Projects
@@ -1737,7 +1737,7 @@ CONTACT BRYAN
 # Space-Chat - AI Oil Tanker Tracking Dashboard
 
 URL: https://bryantotty.com/projects/space-chat.html
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: AI-powered oil tanker tracking dashboard integrating ChatGPT with geospatial data to uncover illicit trade activity.
 
 ← Back to Projects

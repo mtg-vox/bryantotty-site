@@ -38,51 +38,6 @@
             --a-cyan: #00f0ff;
             --a-purple: #9d4edd;
         }
-        /* Page-scoped backdrop: red dominant top, miami glow at bottom */
-        .a-bg {
-            position: fixed; inset: 0; z-index: 0; pointer-events: none;
-            background:
-                radial-gradient(ellipse at 50% 0%, rgba(200, 16, 46, 0.10), transparent 50%),
-                radial-gradient(ellipse at 15% 75%, rgba(255, 46, 136, 0.07), transparent 50%),
-                radial-gradient(ellipse at 85% 95%, rgba(0, 240, 255, 0.05), transparent 55%);
-        }
-        /* Eyebrow */
-        .a-eyebrow {
-            display: inline-flex; align-items: center; gap: 8px;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
-            padding: 6px 14px; border-radius: 999px;
-            color: rgba(255,255,255,0.7); border: 1px solid var(--a-red);
-            background: rgba(200, 16, 46, 0.08);
-            box-shadow: 0 0 20px rgba(200, 16, 46, 0.12);
-        }
-        .a-eyebrow-dot {
-            width: 6px; height: 6px; border-radius: 50%;
-            background: var(--a-red); box-shadow: 0 0 10px var(--a-red);
-            animation: a-pulse 2s ease-in-out infinite;
-        }
-        @keyframes a-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-
-        /* Title gradient : red into pink for the dual energy */
-        .a-title {
-            background: linear-gradient(95deg, var(--a-red) 0%, #ff4466 35%, var(--a-pink) 70%, var(--a-cyan) 100%);
-            background-size: 200% 200%;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: a-gradient 12s ease infinite;
-        }
-        @keyframes a-gradient { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-
-        /* Section eyebrow labels : colored per section persona */
-        .a-label-red    { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--a-red);    margin-bottom: 12px; text-shadow: 0 0 10px rgba(200, 16, 46, 0.45); }
-        .a-label-pink   { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--a-pink);   margin-bottom: 12px; text-shadow: 0 0 10px rgba(255, 46, 136, 0.45); }
-        .a-label-cyan   { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--a-cyan);   margin-bottom: 12px; text-shadow: 0 0 10px rgba(0, 240, 255, 0.4); }
-        .a-label-purple { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--a-purple); margin-bottom: 12px; text-shadow: 0 0 10px rgba(157, 78, 221, 0.45); }
-
-        /* Section H2 : sleek and consistent */
-        .a-h2 { font-size: 28px; font-weight: 700; color: white; margin-bottom: 18px; letter-spacing: -0.01em; line-height: 1.2; }
-
         /* Tag pills */
         .a-tag-red    { background: rgba(200, 16, 46, 0.10); color: var(--a-red);    border: 1px solid rgba(200, 16, 46, 0.4); }
         .a-tag-pink   { background: rgba(255, 46, 136, 0.10); color: var(--a-pink);   border: 1px solid rgba(255, 46, 136, 0.4); }
@@ -91,7 +46,7 @@
         /* Hero portrait frame: red brand glow with a hint of pink underglow */
         .a-portrait {
             border-radius: 12px; overflow: hidden;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 2px solid rgba(200, 16, 46, 0.6);
             box-shadow:
                 0 0 60px rgba(200, 16, 46, 0.20),
                 0 0 120px rgba(255, 46, 136, 0.08);
@@ -100,12 +55,12 @@
         /* Career timeline cards */
         .a-career-card {
             background: rgba(255, 255, 255, 0.025);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 2px solid var(--box-line);
             border-radius: 8px; padding: 16px;
             transition: all 0.3s ease;
         }
-        .a-career-card:hover { border-color: rgba(200, 16, 46, 0.4); background: rgba(200, 16, 46, 0.04); transform: translateY(-2px); }
-        .a-career-card.is-current { border-color: rgba(200, 16, 46, 0.4); background: rgba(200, 16, 46, 0.04); box-shadow: 0 0 30px rgba(200, 16, 46, 0.08); }
+        .a-career-card:hover { border-color: rgba(200, 16, 46, 0.9); background: rgba(200, 16, 46, 0.04); transform: translateY(-2px); }
+        .a-career-card.is-current { border-color: rgba(200, 16, 46, 0.6); background: rgba(200, 16, 46, 0.04); box-shadow: 0 0 30px rgba(200, 16, 46, 0.08); }
 
         /* Cert + tech pills (existing pattern, unified) */
         .a-cert-badge {
@@ -126,7 +81,7 @@
 
         /* Music section card : pink/cyan because it's the most "Miami" */
         .a-card-music {
-            border: 1px solid rgba(255, 46, 136, 0.25);
+            border: 2px solid rgba(255, 46, 136, 0.6);
             background: linear-gradient(135deg, rgba(255, 46, 136, 0.04), rgba(157, 78, 221, 0.02));
             border-left: 3px solid var(--a-pink);
             border-radius: 12px; padding: 28px;
@@ -142,21 +97,21 @@
 
         /* Crypto/Nomad cards : cyan accent for "freedom / nomad" energy */
         .a-card-cyan {
-            border: 1px solid rgba(0, 240, 255, 0.2);
+            border: 2px solid rgba(0, 240, 255, 0.6);
             background: rgba(0, 240, 255, 0.02);
             border-left: 3px solid var(--a-cyan);
             border-radius: 12px; padding: 24px;
         }
         /* Entrepreneur card : purple */
         .a-card-purple {
-            border: 1px solid rgba(157, 78, 221, 0.25);
+            border: 2px solid rgba(157, 78, 221, 0.6);
             background: rgba(157, 78, 221, 0.02);
             border-left: 3px solid var(--a-purple);
             border-radius: 12px; padding: 24px;
         }
         /* Standard red card : for serious professional sections */
         .a-card-red {
-            border: 1px solid rgba(200, 16, 46, 0.25);
+            border: 2px solid rgba(200, 16, 46, 0.6);
             background: rgba(200, 16, 46, 0.02);
             border-left: 3px solid var(--a-red);
             border-radius: 12px; padding: 24px;
@@ -165,12 +120,12 @@
         /* In the Press list */
         .a-press-link {
             display: block; padding: 14px 18px; border-radius: 8px;
-            border: 1px solid rgba(255,255,255,0.06);
+            border: 2px solid var(--box-line);
             background: rgba(255,255,255,0.02);
             color: rgba(255,255,255,0.75);
             transition: all 0.3s; text-decoration: none;
         }
-        .a-press-link:hover { border-color: rgba(200, 16, 46, 0.4); background: rgba(200, 16, 46, 0.04); color: white; transform: translateX(4px); }
+        .a-press-link:hover { border-color: rgba(200, 16, 46, 0.9); background: rgba(200, 16, 46, 0.04); color: white; transform: translateX(4px); }
 
         /* Education item */
         .a-edu-item {
@@ -179,12 +134,6 @@
         }
         .a-edu-item:last-child { border-bottom: none; }
         .a-edu-icon { color: var(--a-red); margin-top: 6px; flex-shrink: 0; font-size: 8px; }
-
-        /* Section dividers : subtle red to pink fade */
-        .a-divider {
-            height: 1px; margin: 56px 0;
-            background: linear-gradient(90deg, transparent, rgba(200, 16, 46, 0.4), rgba(255, 46, 136, 0.2), transparent);
-        }
 
         /* Underline link inside paragraphs */
         .a-link { color: var(--a-red); text-decoration: underline; text-decoration-color: rgba(200, 16, 46, 0.4); text-underline-offset: 4px; transition: all 0.3s; }
@@ -197,7 +146,7 @@
 </head>
 <body class="bg-dark text-white font-['Inter'] min-h-screen overflow-x-hidden">
     <!-- Page-scoped red+miami backdrop replaces the default red grid -->
-    <div class="a-bg" aria-hidden="true"></div>
+    <div class="studio-bg" aria-hidden="true"></div>
 
     <!-- Navigation -->
     <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-xl border-b border-white/5">
@@ -240,13 +189,13 @@
 
             <!-- ============ HERO ============ -->
             <div class="flex justify-center mb-6">
-                <div class="a-eyebrow">
-                    <span class="a-eyebrow-dot"></span>
+                <div class="studio-eyebrow">
+                    <span class="studio-eyebrow-dot"></span>
                     Cybersecurity · AI · Music · Markets
                 </div>
             </div>
             <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-5 leading-[1.05] text-center">
-                <span class="a-title">ABOUT BRYAN</span>
+                <span class="studio-title">ABOUT BRYAN</span>
             </h1>
             <p class="text-white/55 text-lg leading-relaxed mb-12 max-w-2xl mx-auto text-center">
                 A serious technical career in cloud security and AI, powered by music, markets, and a relentless drive to build.
@@ -261,19 +210,19 @@
 
             <!-- ============ INTRO ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">00 · The Person</p>
-                <h2 class="a-h2">Who is Bryan Totty?</h2>
+                <p class="studio-label-red">00 · The Person</p>
+                <h2 class="studio-h2">Who is Bryan Totty?</h2>
                 <p class="text-white/70 leading-relaxed text-base">
                     I've led international business teams, hiked remote mountainsides, performed in front of large audiences, and studied wealth generation and investing deeply. My friends describe me as driven and a supportive mentor. I aim to inspire others to explore beyond their perceived limitations.
                 </p>
             </section>
 
-            <div class="a-divider"></div>
+            <div class="studio-divider"></div>
 
             <!-- ============ CAREER ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">01 · Career</p>
-                <h2 class="a-h2">14+ years across IBM, Red Hat, Meta, Microsoft.</h2>
+                <p class="studio-label-red">01 · Career</p>
+                <h2 class="studio-h2">14+ years across IBM, Red Hat, Meta, Microsoft.</h2>
                 <div class="text-white/70 leading-relaxed space-y-4 text-base mb-8">
                     <p>At <strong class="text-white">Microsoft</strong>, I'm transitioning into a Security Engineer role focused on automation for cloud infrastructure. I build AI agents and tooling that run compliance audits (SOC 2, GDPR, FedRAMP, and other frameworks), enforce least privilege, and surface exposed secrets at scale. The agents use Claude Opus and the latest OpenAI models to scan combinations of infrastructure and databases, drive vulnerability management and remediation across millions of cloud nodes, and pipe findings into automated terminal and email reports that track risk in real time. Most recently, I spent a week on the Redmond campus with the Azure Storage security team: <a href="blog/microsoft-redmond-azure-storage-security.html" class="a-link">read the field note</a>.</p>
                     <p>Before Microsoft, I was at <strong class="text-white">Meta</strong> running enterprise security programs at massive scale. I migrated 30K+ VDI clients for global operations, drove a legal hold program across 100K+ devices, and led a secure USB rollout that touched 10K+ users. Big company, big numbers, fast pace.</p>
@@ -306,12 +255,12 @@
                 </div>
             </section>
 
-            <div class="a-divider"></div>
+            <div class="studio-divider"></div>
 
             <!-- ============ AI & AUTOMATION ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">02 · AI &amp; Automation</p>
-                <h2 class="a-h2">If AI can handle it, I'm automating it.</h2>
+                <p class="studio-label-red">02 · AI &amp; Automation</p>
+                <h2 class="studio-h2">If AI can handle it, I'm automating it.</h2>
                 <div class="a-card-red">
                     <p class="text-white/70 leading-relaxed text-base">
                         I build AI tools and workflows that make security programs run faster. At Microsoft, that means agents that audit compliance frameworks, enforce least privilege, hunt exposed secrets, and drive vulnerability remediation across millions of cloud nodes, with automated terminal and email reporting on top. Outside of work, I build custom AI agents for market analysis, real estate research, and personal productivity.
@@ -321,8 +270,8 @@
 
             <!-- ============ CERTIFICATIONS & TECH STACK ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">03 · Credentials &amp; Stack</p>
-                <h2 class="a-h2">Certifications.</h2>
+                <p class="studio-label-red">03 · Credentials &amp; Stack</p>
+                <h2 class="studio-h2">Certifications.</h2>
                 <div class="flex flex-wrap gap-2 mb-8">
                     <span class="a-cert-badge"><span class="text-glow">■</span> RHCE / Red Hat Certified Engineer</span>
                     <span class="a-cert-badge"><span class="text-glow">■</span> CCNA / Cisco Certified Network Associate</span>
@@ -350,12 +299,12 @@
                 </div>
             </section>
 
-            <div class="a-divider"></div>
+            <div class="studio-divider"></div>
 
             <!-- ============ MARKETS & INVESTING ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">04 · Markets &amp; Investing</p>
-                <h2 class="a-h2">A decade of disciplined study.</h2>
+                <p class="studio-label-red">04 · Markets &amp; Investing</p>
+                <h2 class="studio-h2">A decade of disciplined study.</h2>
                 <div class="text-white/70 leading-relaxed space-y-4 text-base">
                     <p>I began studying the traditional stock market and investments pretty intensely around <strong class="text-white">2015</strong>. Knowledge is power in this space, and contrary to conventional belief, the small investors (non multi-billion dollar funds) have a lot more potential for large returns than the bigger players do. I read every possible book I could get on general finance over the course of years and would fall asleep listening to audio books related to financial success to program myself to think about it constantly.</p>
                     <p>In <strong class="text-white">2019</strong>, I began advanced technical market analysis courses, which I have studied deeply on a daily basis for years to master technical analysis and options trading.</p>
@@ -364,8 +313,8 @@
 
             <!-- ============ ENTREPRENEUR ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-purple">05 · Entrepreneur</p>
-                <h2 class="a-h2">Music led to business led to crypto.</h2>
+                <p class="studio-label-purple">05 · Entrepreneur</p>
+                <h2 class="studio-h2">Music led to business led to crypto.</h2>
                 <div class="a-card-purple">
                     <p class="text-white/70 leading-relaxed text-base">
                         My path to becoming an entrepreneur started with my passion for music and evolved out of necessity. In order to market, brand, and get my message out, I had to become one. Later in life, I've taken that passion for business and startups and bundled it into my intense interest in technology and cryptocurrencies. I frequent meetup events and conferences to always keep learning, often where I meet other entrepreneurs whom I partner with. I am an early investor in a few small startups with big potential.
@@ -375,8 +324,8 @@
 
             <!-- ============ CRYPTO ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-cyan">06 · Crypto</p>
-                <h2 class="a-h2">Tokens travel. So do I.</h2>
+                <p class="studio-label-cyan">06 · Crypto</p>
+                <h2 class="studio-h2">Tokens travel. So do I.</h2>
                 <div class="a-card-cyan">
                     <p class="text-white/70 leading-relaxed text-base">
                         The crypto market is a natural fit for my interests and skillset because I have a long background in technology and a deep study and discipline towards investing, trading, and technical analysis. It also bundles in nicely with a nomad lifestyle when you can take your tokens anywhere and easily transact internationally. It can also serve to prepare in the wake of global currency turbulence as we have seen since the 2020 pandemic. These cycles are not new, but have been accelerated by governments around the world.
@@ -386,20 +335,20 @@
 
             <!-- ============ NOMAD ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-cyan">07 · Nomad</p>
-                <h2 class="a-h2">Freedom-first community operator.</h2>
+                <p class="studio-label-cyan">07 · Nomad</p>
+                <h2 class="studio-h2">Freedom-first community operator.</h2>
                 <div class="text-white/70 leading-relaxed space-y-4 text-base">
                     <p>Community operator and curator for a high net worth nomad community closely associated with Nomad Capitalist, but not directly affiliated. I can be contacted directly if you would like to join our WhatsApp and Discord groups for the private links.</p>
                     <p>We share real-world business experience focused on freedom, tax efficiency, and international business and investing opportunities. I am also knowledgeable about residencies and citizenships for multiple countries to allow optimal flexibility in freedom and lifestyle.</p>
                 </div>
             </section>
 
-            <div class="a-divider"></div>
+            <div class="studio-divider"></div>
 
             <!-- ============ MUSIC (the Miami energy lives here) ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-pink">08 · Music</p>
-                <h2 class="a-h2">By 25, I owned a record label.</h2>
+                <p class="studio-label-pink">08 · Music</p>
+                <h2 class="studio-h2">By 25, I owned a record label.</h2>
 
                 <div class="a-card-music">
                     <!-- Decorative neon palm -->
@@ -432,18 +381,18 @@
                 </div>
 
                 <div class="mt-6 flex justify-center md:justify-start">
-                    <a href="https://youtu.be/rwaaFwTluLU" target="_blank" rel="noopener noreferrer" class="block max-w-sm w-full" style="border-radius: 8px; overflow: hidden; border: 1px solid rgba(255, 46, 136, 0.3); box-shadow: 0 0 30px rgba(255, 46, 136, 0.12);">
+                    <a href="https://youtu.be/rwaaFwTluLU" target="_blank" rel="noopener noreferrer" class="block max-w-sm w-full" style="border-radius: 8px; overflow: hidden; border: 2px solid rgba(255, 46, 136, 0.6); box-shadow: 0 0 30px rgba(255, 46, 136, 0.12);">
                         <img src="images/about/website-small.jpg" width="800" height="450" alt="Music Video Myrtle Beach" class="w-full hover:opacity-90 transition" loading="lazy">
                     </a>
                 </div>
             </section>
 
-            <div class="a-divider"></div>
+            <div class="studio-divider"></div>
 
             <!-- ============ EDUCATION ============ -->
             <section class="reveal mb-14">
-                <p class="a-label-red">09 · Education</p>
-                <h2 class="a-h2">Where I trained.</h2>
+                <p class="studio-label-red">09 · Education</p>
+                <h2 class="studio-h2">Where I trained.</h2>
                 <div class="a-card-red">
                     <div class="a-edu-item">
                         <span class="a-edu-icon">■</span>

@@ -54,7 +54,7 @@
 
         /* ========== APP CHROME (mock browser frame) ========== */
         .rt-app {
-            border: 1px solid var(--rt-border-strong);
+            border: 2px solid var(--box-line);
             background: linear-gradient(180deg, #0a0a0c, #050507);
             border-radius: 12px; overflow: hidden;
             box-shadow: 0 40px 100px rgba(0,0,0,0.6), 0 0 80px rgba(200,16,46,0.04);
@@ -106,7 +106,7 @@
         .rt-btn-ghost { background: transparent; color: var(--rt-muted); border: 1px solid var(--rt-border-strong); }
 
         .rt-card {
-            background: var(--rt-panel); border: 1px solid var(--rt-border);
+            background: var(--rt-panel); border: 2px solid var(--box-line);
             border-radius: 6px; padding: 14px;
         }
         .rt-kpi-label { font-family: 'Inter', sans-serif; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rt-muted); }
@@ -129,7 +129,7 @@
         .rt-bar-val { width: 56px; text-align: right; color: var(--rt-muted); font-variant-numeric: tabular-nums; }
 
         /* Platform tile */
-        .rt-platform-tile { background: var(--rt-panel); border: 1px solid var(--rt-border); border-radius: 6px; padding: 10px; }
+        .rt-platform-tile { background: var(--rt-panel); border: 2px solid var(--box-line); border-radius: 6px; padding: 10px; }
         .rt-platform-tile.ig { border-left: 3px solid #E1306C; }
         .rt-platform-tile.fb { border-left: 3px solid #1877F2; }
         .rt-platform-tile.yt { border-left: 3px solid #FF0000; }
@@ -154,14 +154,14 @@
         .rt-platform-delta.down { color: var(--rt-kill); }
 
         /* Action card */
-        .rt-action { background: var(--rt-panel); border: 1px solid var(--rt-border); border-radius: 6px; padding: 10px; }
-        .rt-action.warn { border-color: rgba(234,179,8,0.4); background: rgba(234,179,8,0.05); }
-        .rt-action.kill { border-color: rgba(239,68,68,0.4); background: rgba(239,68,68,0.05); }
+        .rt-action { background: var(--rt-panel); border: 2px solid var(--box-line); border-radius: 6px; padding: 10px; }
+        .rt-action.warn { border-color: rgba(234,179,8, 0.6); background: rgba(234,179,8,0.05); }
+        .rt-action.kill { border-color: rgba(239,68,68, 0.6); background: rgba(239,68,68,0.05); }
         .rt-action-title { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 700; color: white; }
         .rt-action-detail { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--rt-muted); margin-top: 3px; line-height: 1.4; }
 
         /* Ask bar */
-        .rt-ask { display: flex; gap: 6px; align-items: center; background: var(--rt-panel); border: 1px solid var(--rt-border); border-radius: 6px; padding: 8px 10px; font-family: 'Inter', sans-serif; font-size: 11px; color: var(--rt-muted); }
+        .rt-ask { display: flex; gap: 6px; align-items: center; background: var(--rt-panel); border: 2px solid var(--box-line); border-radius: 6px; padding: 8px 10px; font-family: 'Inter', sans-serif; font-size: 11px; color: var(--rt-muted); }
         .rt-ask-input { flex: 1; }
         .rt-ask-btn { background: var(--rt-red); color: white; font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 700; padding: 4px 12px; border-radius: 3px; }
 
@@ -192,21 +192,21 @@
         .rt-section-label { display: flex; align-items: center; justify-content: center; width: fit-content; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.82); margin: 0 auto 16px; padding: 9px 14px; border: 1px solid var(--rt-red-dim); border-radius: 999px; background: rgba(200,16,46,0.08); box-shadow: 0 0 20px rgba(200,16,46,0.08); text-align: center; }
         .rt-h2 { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; color: white; margin-bottom: 24px; line-height: 1.15; }
         .rt-divider { height: 1px; background: linear-gradient(90deg, transparent, var(--rt-red-dim), transparent); margin: 64px 0; }
-        .rt-pillar { border: 1px solid var(--rt-border); background: rgba(255,255,255,0.015); border-radius: 12px; padding: 24px; transition: all 0.3s ease; height: 100%; }
-        .rt-pillar:hover { border-color: var(--rt-red-dim); background: rgba(200,16,46,0.03); transform: translateY(-2px); }
+        .rt-pillar { border: 2px solid var(--box-line); background: rgba(255,255,255,0.015); border-radius: 12px; padding: 24px; transition: all 0.3s ease; height: 100%; }
+        .rt-pillar:hover { border-color: rgba(200,16,46,.9); background: rgba(200,16,46,0.03); transform: translateY(-2px); }
         .rt-pillar-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--rt-red); letter-spacing: 0.2em; margin-bottom: 10px; }
-        .rt-stat { border: 1px solid var(--rt-border); background: rgba(255,255,255,0.015); border-radius: 10px; padding: 18px 20px; transition: all 0.3s ease; }
-        .rt-stat:hover { border-color: var(--rt-red-dim); background: rgba(200,16,46,0.03); }
+        .rt-stat { border: 2px solid var(--box-line); background: rgba(255,255,255,0.015); border-radius: 10px; padding: 18px 20px; transition: all 0.3s ease; }
+        .rt-stat:hover { border-color: rgba(200,16,46,.9); background: rgba(200,16,46,0.03); }
         .rt-stat-num { font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 700; color: white; line-height: 1; }
         .rt-stat-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rt-muted); margin-top: 8px; }
         .rt-tech-pill { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.55); border-radius: 4px; margin: 3px; background: rgba(255,255,255,0.02); }
         .rt-jump-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 18px; }
-        .rt-jump-card { display: block; text-align: center; border: 1px solid var(--rt-border); background: rgba(255,255,255,0.018); border-radius: 12px; padding: 15px 10px; text-decoration: none; transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease; }
-        .rt-jump-card:hover { border-color: var(--rt-red-dim); background: rgba(200,16,46,0.06); transform: translateY(-2px); }
+        .rt-jump-card { display: block; text-align: center; border: 2px solid var(--box-line); background: rgba(255,255,255,0.018); border-radius: 12px; padding: 15px 10px; text-decoration: none; transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease; }
+        .rt-jump-card:hover { border-color: rgba(200,16,46,.9); background: rgba(200,16,46,0.06); transform: translateY(-2px); }
         .rt-jump-num { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; color: rgba(255,255,255,0.48); margin-bottom: 5px; }
         .rt-jump-title { display: block; color: white; font-weight: 700; font-size: 13px; line-height: 1.2; }
         .rt-merch-showcase { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 18px; align-items: stretch; margin-top: 30px; }
-        .rt-merch-image-card { position: relative; overflow: hidden; border: 1px solid var(--rt-border-strong); border-radius: 12px; background: #08080a; min-height: 320px; }
+        .rt-merch-image-card { position: relative; overflow: hidden; border: 2px solid var(--box-line); border-radius: 12px; background: #08080a; min-height: 320px; }
         .rt-merch-image-card img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; display: block; filter: blur(1.2px) saturate(0.7) contrast(0.92); transform: scale(1.025); opacity: 0.88; }
         .rt-merch-image-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.72) 100%); pointer-events: none; }
         .rt-merch-sample-badge { position: absolute; top: 14px; left: 14px; z-index: 1; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.82); border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.55); border-radius: 999px; padding: 7px 10px; backdrop-filter: blur(8px); }
@@ -215,11 +215,11 @@
         .rt-merch-redactions span:nth-child(1) { width: 72%; }
         .rt-merch-redactions span:nth-child(2) { width: 46%; }
         .rt-merch-redactions span:nth-child(3) { width: 58%; background: rgba(200,16,46,0.28); }
-        .rt-merch-panel { border: 1px solid var(--rt-border); border-radius: 12px; background: rgba(255,255,255,0.018); padding: 18px; display: flex; flex-direction: column; justify-content: center; }
+        .rt-merch-panel { border: 2px solid var(--box-line); border-radius: 12px; background: rgba(255,255,255,0.018); padding: 18px; display: flex; flex-direction: column; justify-content: center; }
         .rt-merch-panel h3 { color: white; font-size: 18px; font-weight: 700; margin-bottom: 8px; }
         .rt-merch-panel p { color: rgba(255,255,255,0.58); font-size: 14px; line-height: 1.65; margin-bottom: 16px; }
         .rt-merch-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-        .rt-merch-metric { border: 1px solid var(--rt-border); border-radius: 8px; background: rgba(0,0,0,0.22); padding: 12px 10px; }
+        .rt-merch-metric { border: 2px solid var(--box-line); border-radius: 8px; background: rgba(0,0,0,0.22); padding: 12px 10px; }
         .rt-merch-metric strong { display: block; color: white; font-size: 18px; line-height: 1; margin-bottom: 6px; }
         .rt-merch-metric span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 9px; line-height: 1.35; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rt-muted); }
 
@@ -270,7 +270,7 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bryantotty.com/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://bryantotty.com/projects.html"},{"@type":"ListItem","position":3,"name":"Artist Growth OS - AI Command Center for Musicians","item":"https://bryantotty.com/projects/artist-growth-os.html"}]}</script>
     <!-- /seo:breadcrumbs -->
 </head>
-<body class="bg-dark text-white font-['Inter'] min-h-screen">
+<body class="projects-detail bg-dark text-white font-['Inter'] min-h-screen">
     <div class="grid-bg" aria-hidden="true"></div>
 
     <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-xl border-b border-white/5">
@@ -308,7 +308,7 @@
 
         <!-- ======================== HERO (stacked) ======================== -->
         <section class="max-w-5xl mx-auto relative">
-            <a href="../projects.html" class="text-white/40 hover:text-glow text-sm mb-8 inline-block transition-colors">&larr; Back to Projects</a>
+            <a href="../projects.html" class="return-link">&larr; Back to Projects</a>
 
             <div class="text-center mb-14">
                 <div class="rt-eyebrow mb-6 mx-auto">
@@ -1215,7 +1215,7 @@
                     </div>
 
                     <!-- Red flags card -->
-                    <div class="rt-card" style="margin-top:14px; padding:14px; border-color:rgba(239,68,68,0.4); background:rgba(239,68,68,0.04);">
+                    <div class="rt-card" style="margin-top:14px; padding:14px; border-color:rgba(239,68,68, 0.6); background:rgba(239,68,68,0.04);">
                         <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
                             <strong style="color:#fca5a5; font-size:12px;">AI Red-Flag Scan</strong>
                             <span class="rt-pill red" style="font-size:9px;">3 Concerns</span>
@@ -1350,7 +1350,7 @@
 
         <!-- ======================== CTA ======================== -->
         <section class="max-w-4xl mx-auto">
-            <div style="border:1px solid var(--rt-red-dim); background: linear-gradient(135deg, rgba(200,16,46,0.08), rgba(0,0,0,0.04)); border-radius:16px; padding:40px; text-align:center;">
+            <div style="border:2px solid rgba(200,16,46,.6); background: linear-gradient(135deg, rgba(200,16,46,0.08), rgba(0,0,0,0.04)); border-radius:16px; padding:40px; text-align:center;">
                 <p class="font-['JetBrains_Mono'] text-xs tracking-[0.25em] uppercase text-glow mb-3">Private build · 2026</p>
                 <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">Want to talk shop?</h2>
                 <p class="text-white/55 max-w-xl mx-auto mb-8">Building AI agents for media businesses, multi-platform automation, or artist-tech infrastructure? I'd love to compare notes. Or run this for your release. <a href="../creative.html#services" class="text-glow hover:text-red-300 underline">Artist services overview &rarr;</a></p>

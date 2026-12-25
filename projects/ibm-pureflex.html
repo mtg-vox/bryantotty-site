@@ -70,14 +70,14 @@
 
         .p-frame {
             border-radius: 8px; overflow: hidden;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 2px solid var(--box-line);
             box-shadow:
                 0 0 50px rgba(31, 112, 193, 0.18),
                 0 0 100px rgba(5, 48, 173, 0.08);
         }
 
-        .p-card-blue  { border: 1px solid rgba(31, 112, 193, 0.3); background: rgba(31, 112, 193, 0.025); border-left: 3px solid var(--p-blue); border-radius: 8px; padding: 24px; box-shadow: 0 0 30px rgba(31, 112, 193, 0.05); }
-        .p-card-green { border: 1px solid rgba(34, 197, 94, 0.3); background: rgba(34, 197, 94, 0.02); border-left: 3px solid var(--p-green); border-radius: 8px; padding: 24px; box-shadow: 0 0 30px rgba(34, 197, 94, 0.04); }
+        .p-card-blue  { border: 2px solid rgba(31, 112, 193, 0.6); background: rgba(31, 112, 193, 0.025); border-left: 3px solid var(--p-blue); border-radius: 8px; padding: 24px; box-shadow: 0 0 30px rgba(31, 112, 193, 0.05); }
+        .p-card-green { border: 2px solid rgba(34, 197, 94, 0.6); background: rgba(34, 197, 94, 0.02); border-left: 3px solid var(--p-green); border-radius: 8px; padding: 24px; box-shadow: 0 0 30px rgba(34, 197, 94, 0.04); }
 
         /* Responsibility item */
         .p-resp {
@@ -95,7 +95,7 @@
 
         /* Stat card */
         .p-stat {
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 2px solid var(--box-line);
             background: rgba(255,255,255,0.02);
             border-radius: 8px; padding: 18px;
             text-align: center;
@@ -128,7 +128,7 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bryantotty.com/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://bryantotty.com/projects.html"},{"@type":"ListItem","position":3,"name":"IBM PureFlex System","item":"https://bryantotty.com/projects/ibm-pureflex.html"}]}</script>
     <!-- /seo:breadcrumbs -->
 </head>
-<body class="bg-dark text-white font-['Inter'] min-h-screen">
+<body class="projects-detail bg-dark text-white font-['Inter'] min-h-screen">
     <!-- Page-scoped data-center backdrop replaces default red grid -->
     <div class="p-bg" aria-hidden="true"></div>
     <div class="p-grid" aria-hidden="true"></div>
@@ -165,7 +165,7 @@
 
     <main class="pt-28 pb-24 px-6 relative">
         <div class="max-w-3xl mx-auto relative">
-            <a href="../projects.html" class="text-white/40 hover:text-ibm-blue text-sm mb-8 inline-block transition-colors">&larr; Back to Projects</a>
+            <a href="../projects.html" class="return-link">&larr; Back to Projects</a>
 
             <!-- Header -->
             <div class="flex justify-center mb-6">

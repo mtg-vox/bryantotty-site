@@ -18,13 +18,13 @@
 }
 .consulting :is(.problem-row,.offer-row) {
  padding:24px;
- border:2px solid rgba(255,255,255,.28);
+ border:2px solid var(--box-line);
  border-radius:8px;
  background:rgba(255,255,255,.025);
 }
 .consulting .output-list > div {
  padding:20px;
- border:2px solid rgba(255,255,255,.28);
+ border:2px solid var(--box-line);
  border-radius:8px;
  background:rgba(255,255,255,.025);
 }
@@ -34,7 +34,7 @@
  max-width:900px;
 }
 .consulting details {
- border:2px solid rgba(255,255,255,.28);
+ border:2px solid var(--box-line);
  border-radius:8px;
  padding-inline:20px;
  background:rgba(255,255,255,.025);
@@ -62,7 +62,7 @@
 .consulting .process-note {font-size:13px!important;line-height:1.8;}
 .consulting .deliverable .document-label {font-size:11px;}
 .consulting summary {font-size:17px;line-height:1.55;}
-.consulting .portrait-photo {border:2px solid rgba(255,255,255,.32);}
+.consulting .portrait-photo {border:2px solid rgba(200,16,46,.6);filter:none;}
 @media (max-width:800px) {
  .consulting :is(.problem-row,.offer-row) {padding:20px;}
  .consulting .problem-row {grid-template-columns:22px minmax(0,1fr);gap:10px;}
