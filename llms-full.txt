@@ -604,7 +604,7 @@ REQUEST A TALK
 # Blog - Bryan Totty | Cloud Security, Crypto, Web Development
 
 URL: https://bryantotty.com/blog.html
-Updated: 2026-12-19
+Updated: 2026-12-25
 Summary: Bryan Totty's blog covering cloud security, cryptocurrency, web development, Harvard Business School, and tech industry insights.
 
 Field notes · long-form · lessons learned
@@ -614,6 +614,13 @@ Notes from the road across tech , crypto , business , and the gear and habits th
 00 · Field Notes
 
 ## On the ground, in the room.
+[Image: Our group by the blue-lit stage at America Business Forum]
+December 25, 2026
+Miami
+
+### America Business Forum 2026
+Meeting business leaders at Kaseya Center and getting to know Miami’s business community beyond tech.
+Written by Bryan Totty
 [Image: Bryan Totty at the Microsoft sign on the Redmond campus]
 September 23, 2026
 Cloud Security
@@ -702,6 +709,41 @@ SEND MESSAGE
 ## LinkedIn
 linkedin.com/in/bryantotty
 (https://www.linkedin.com/in/bryantotty/)
+
+---
+
+# America Business Forum 2026 in Miami
+
+URL: https://bryantotty.com/blog/american-business-forum-2026.html
+Published: 2026-12-25
+Updated: 2026-12-25
+Summary: Bryan Totty at America Business Forum 2026 in Miami, meeting business leaders across tech and other industries through Diamond Pass VIP networking at Kaseya Center.
+
+← Back to Blog
+FIELD NOTES / MIAMI, FL
+
+## America Business Forum 2026
+If you’re trying to find me in the group photo, look for the guy who wore a red floral shirt to a business forum. It’s Miami. I stand by it.
+KASEYA CENTER
+DECEMBER 16–17, 2026
+[Image: Our group by the blue-lit stage at America Business Forum]
+
+## Why I went
+I went to America Business Forum (https://www.americabusiness.com/america-business-miami/miami) at Miami’s Kaseya Center (https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center) to meet business leaders. My Diamond Pass gave me access to the VIP networking events and meetings, where I got to talk with people in tech and a mix of other industries.
+
+## There was a moon in the arena.
+Look up from the stage and there it was, hanging over the seats. From underneath, you could see the Kaseya Center logo right on the moon. Naturally, I had to get it in a selfie.
+[Image: The suspended moon with Kaseya Center on the underside]
+[Image: My selfie with the blue moon overhead]
+Same moon. Two very different camera angles.
+
+## Between sessions
+I’ve spent the last few years getting more involved in Miami’s business community. Working in tech, it’s easy to spend a whole event talking to people who do what I do. Part of the fun of a forum like this is finding out what someone in a completely different business is working on.
+[Image: Blue light wrapping around the Forum stage]
+[Image: A crowded lounge under winding ceiling lights]
+[Image: A selfie from our seats in the arena]
+[Image: Posing in the concourse in my red floral shirt]
+That’s what keeps me showing up around Miami. There’s always someone interesting I haven’t met yet.
 
 ---
 

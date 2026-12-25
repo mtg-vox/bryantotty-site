@@ -68,6 +68,7 @@ Azure, AWS, Docker, Kubernetes, Python, PowerShell, Bash, KQL, Linux, SELinux, G
 - [Privacy Policy](https://bryantotty.com/privacy.html): Privacy policy and terms of use for bryantotty.com. No cookies, no tracking, no analytics.
 
 ## Blog Posts
+- [America Business Forum 2026 in Miami](https://bryantotty.com/blog/american-business-forum-2026.html) (2026-12-25): Bryan Totty at America Business Forum 2026 in Miami, meeting business leaders across tech and other industries through Diamond Pass VIP networking at Kaseya Center.
 - [A Week in Redmond with Azure Storage Security](https://bryantotty.com/blog/microsoft-redmond-azure-storage-security.html) (2026-09-23): A week at Microsoft's Redmond campus with the Azure Storage security team on AI security, automation, emerging threats, and cloud security metrics.
 - [Getting Started on Ethereum](https://bryantotty.com/blog/getting-started-ethereum.html) (2023-02-12): Notes and resources for getting started in Ethereum development: tools, courses, and community links.
 - [How Difficult is Harvard's HBX CORe Program?](https://bryantotty.com/blog/harvard-hbx-core.html) (2023-02-12): Honest review of Harvard's HBX CORe (Business Analytics, Economics, Financial Accounting). What it costs in time and how to actually pass.

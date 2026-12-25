@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://bryantotty.com/blog.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -44,6 +44,11 @@
     <loc>https://bryantotty.com/privacy.html</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bryantotty.com/blog/american-business-forum-2026.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://bryantotty.com/blog/getting-started-ethereum.html</loc>
