@@ -7,7 +7,7 @@
 # Bryan Totty - Cloud Security Leader, AI Builder & Investor
 
 URL: https://bryantotty.com/
-Updated: 2026-12-07
+Updated: 2026-12-25
 Summary: Bryan Totty is a Cloud Security Engineer at Microsoft building AI security automation for Azure: compliance, least privilege, and vulnerability management.
 
 > MICROSOFT · RED HAT · IBM · META
@@ -146,7 +146,7 @@ SEE SPEAKING TOPICS
 # Projects - Bryan Totty | Tech, Crypto, Hardware, AI
 
 URL: https://bryantotty.com/projects.html
-Updated: 2026-12-19
+Updated: 2026-12-25
 Summary: Bryan Totty's projects spanning AI security automation, AI-powered dashboards, Solana NFT development, IBM hardware R&D, and more.
 
 Builds · experiments · shipped work
@@ -201,7 +201,7 @@ START A CONVERSATION
 # Creative Studio | Bryan Totty - Music, Artist Marketing, Fashion
 
 URL: https://bryantotty.com/creative.html
-Updated: 2026-12-19
+Updated: 2026-12-25
 Summary: Explore Bryan Totty's Creative Studio: Totty Music LLC, RED T7GER, artist marketing services, RED T7GER Unlimited apparel, album art, and brand identity systems.
 
 Music · Fashion · Design · Brand
@@ -389,7 +389,7 @@ CONTACT FOR COLLAB
 # Independent AI Security & Agent Governance Consulting
 
 URL: https://bryantotty.com/consulting.html
-Updated: 2026-12-19
+Updated: 2026-12-25
 Summary: Independent AI security and agent governance consulting by Bryan Totty. Readiness reviews, hardened AI agent pilots, and fractional advisory for mid-market, Microsoft/Azure, and regulated teams.
 
 INDEPENDENT AI SECURITY & AGENT GOVERNANCE

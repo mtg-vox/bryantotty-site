@@ -6,12 +6,12 @@
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
     <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), interest-cohort=()" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io" />
-    <title>Privacy Policy - No Cookies or Tracking - Bryan Totty</title>
-    <meta name="description" content="Privacy policy and terms of use for bryantotty.com. No cookies, no tracking, no analytics.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google.com/g/collect https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io" />
+    <title>Privacy Policy - Bryan Totty</title>
+    <meta name="description" content="Privacy policy and terms of use for bryantotty.com. How this site uses cookieless Google Analytics and handles contact forms.">
     <link rel="canonical" href="https://bryantotty.com/privacy.html">
-    <meta property="og:title" content="Privacy Policy - No Cookies or Tracking - Bryan Totty">
-    <meta property="og:description" content="Privacy policy and terms of use for bryantotty.com. No cookies, no tracking, no analytics.">
+    <meta property="og:title" content="Privacy Policy - Bryan Totty">
+    <meta property="og:description" content="Privacy policy and terms of use for bryantotty.com. How this site uses cookieless Google Analytics and handles contact forms.">
     <meta property="og:image" content="https://bryantotty.com/images/about/suite-square.jpg">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bryantotty.com/privacy.html">
@@ -25,13 +25,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=20260509a">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Privacy Policy - No Cookies or Tracking - Bryan Totty">
-    <meta name="twitter:description" content="Privacy policy and terms of use for bryantotty.com. No cookies, no tracking, no analytics.">
+    <meta name="twitter:title" content="Privacy Policy - Bryan Totty">
+    <meta name="twitter:description" content="Privacy policy and terms of use for bryantotty.com. How this site uses cookieless Google Analytics and handles contact forms.">
     <meta name="twitter:image" content="https://bryantotty.com/images/about/suite-square.jpg">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://bryantotty.com/privacy.html","name":"Privacy Policy"}</script>
     <!-- seo:breadcrumbs -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bryantotty.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://bryantotty.com/privacy.html"}]}</script>
     <!-- /seo:breadcrumbs -->
+    <script defer src="/analytics.js"></script>
 </head>
 <body class="bg-dark text-white font-['Inter'] min-h-screen overflow-x-hidden">
     <!-- Animated grid background -->
@@ -76,7 +77,7 @@
     <main class="pt-28 pb-20 px-6">
         <div class="max-w-3xl mx-auto prose-invert">
             <h1 class="site-title text-4xl md:text-5xl font-bold tracking-tight mb-4">PRIVACY POLICY</h1>
-            <p class="text-white/40 font-['JetBrains_Mono'] text-xs tracking-[0.2em] uppercase mb-16">Last updated: December 1, 2026</p>
+            <p class="text-white/40 font-['JetBrains_Mono'] text-xs tracking-[0.2em] uppercase mb-16">Last updated: December 25, 2026</p>
 
             <section class="mb-16">
                 <h2 class="text-2xl font-semibold mb-6">Overview</h2>
@@ -85,7 +86,7 @@
                     <p>This privacy policy describes how bryantotty.com ("this website") handles information. This is a personal, static website hosted on GitHub Pages. Your privacy is important and this site is designed to collect as little data as possible.</p>
 
                     <h3 class="text-lg font-semibold text-white/90 pt-4">What This Site Collects</h3>
-                    <p>This website does not use cookies, tracking scripts, analytics software, or advertising networks. No account creation or login is required.</p>
+                    <p>This site uses Google Analytics 4 to understand which pages people visit and how they find the site. Analytics and advertising cookie storage are disabled. No account creation or login is required.</p>
                     <p>The contact form collects the information you voluntarily submit: your name, email address, inquiry type, message, and optional organization. This data is processed by <strong class="text-white/90">Formspree</strong>, a third-party form handling service, and delivered to my email inbox. The consulting page directs you to this existing contact form; it does not operate a separate inquiry form. Please do not submit passwords, customer records, confidential documents, or details of an active incident.</p>
 
                     <h3 class="text-lg font-semibold text-white/90 pt-4">Third-Party Services</h3>
@@ -93,6 +94,7 @@
                     <ul class="list-disc list-inside space-y-2 ml-2">
                         <li><strong class="text-white/80">GitHub Pages</strong>: Hosting provider. GitHub may collect server logs including IP addresses. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer" class="text-glow hover:text-red-300 underline">GitHub's Privacy Statement</a>.</li>
                         <li><strong class="text-white/80">Formspree</strong>: Contact form processor. See <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer" class="text-glow hover:text-red-300 underline">Formspree's Privacy Policy</a>.</li>
+                        <li><strong class="text-white/80">Google Analytics 4</strong>: Even without analytics cookies, your browser sends Google usage information such as the page viewed, referring site, browser and device details, and interactions. Google receives your IP address with the request and may estimate your approximate location. I use this information for traffic reports, not personalized advertising. This site skips Analytics when your browser sends Global Privacy Control or Do Not Track. See <a href="https://policies.google.com/privacy" class="underline">Google’s Privacy Policy</a>.</li>
                         <li><strong class="text-white/80">Google Fonts</strong>: Font delivery. Google may collect usage data. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-glow hover:text-red-300 underline">Google's Privacy Policy</a>.</li>
                         <li><strong class="text-white/80">Tailwind CSS</strong>: Compiled CSS is served from this website; no Tailwind CDN request is needed.</li>
                     </ul>

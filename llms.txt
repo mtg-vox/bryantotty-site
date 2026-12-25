@@ -65,7 +65,7 @@ Azure, AWS, Docker, Kubernetes, Python, PowerShell, Bash, KQL, Linux, SELinux, G
 - [Speaking](https://bryantotty.com/speaking.html): Bryan Totty speaks on cloud security, AI, creative entrepreneurship, self-mastery, and modern social dynamics. Available for keynotes, panels, podcasts, and workshops.
 - [Blog](https://bryantotty.com/blog.html): Bryan Totty's blog covering cloud security, cryptocurrency, web development, Harvard Business School, and tech industry insights.
 - [Contact](https://bryantotty.com/contact.html): Get in touch with Bryan Totty. Security Engineer at Microsoft, AI builder, investor, and musician. Available for cloud and AI security consulting and advisory.
-- [Privacy Policy](https://bryantotty.com/privacy.html): Privacy policy and terms of use for bryantotty.com. No cookies, no tracking, no analytics.
+- [Privacy Policy](https://bryantotty.com/privacy.html): Privacy policy and terms of use for bryantotty.com. How this site uses cookieless Google Analytics and handles contact forms.
 
 ## Blog Posts
 - [America Business Forum 2026 in Miami](https://bryantotty.com/blog/american-business-forum-2026.html) (2026-12-25): Bryan Totty at America Business Forum 2026 in Miami, meeting business leaders across tech and other industries through Diamond Pass VIP networking at Kaseya Center.
