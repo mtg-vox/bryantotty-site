@@ -1,4 +1,4 @@
-// Production only. No advertising or analytics storage, even on repeat visits.
+// Production only. US analytics cookies only. Advertising remains disabled worldwide.
 (() => {
     if (location.origin !== 'https://bryantotty.com' || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
     const id = 'G-ZHZKNJ3ZXB';
@@ -8,6 +8,7 @@
         analytics_storage: 'denied', ad_storage: 'denied',
         ad_user_data: 'denied', ad_personalization: 'denied'
     });
+    gtag('consent', 'default', { region: ['US'], analytics_storage: 'granted' });
     gtag('set', 'ads_data_redaction', true);
     gtag('js', new Date());
     gtag('config', id, {
