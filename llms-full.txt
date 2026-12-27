@@ -146,7 +146,7 @@ SEE SPEAKING TOPICS
 # Projects - Bryan Totty | Tech, Crypto, Hardware, AI
 
 URL: https://bryantotty.com/projects.html
-Updated: 2026-12-25
+Updated: 2026-12-27
 Summary: Bryan Totty's projects spanning AI security automation, AI-powered dashboards, Solana NFT development, IBM hardware R&D, and more.
 
 Builds · experiments · shipped work
@@ -156,6 +156,14 @@ Selected work across AI agents , security , crypto , and hardware R&D , from For
 01 · Build Matrix
 
 ## Selected work, by the numbers.
+SAMPLE REPORT Card purchase $96
+Card payment Transfer
+Net spending $96
+AI AGENT
+LOCAL FIRST
+
+### Personal Finance Recap
+I built a Hermes skill to check a budget against bank and card exports. Try a fictional purchase to see how it avoids counting the same expense twice.
 [Image: Housing Decision Agent: ranked homes with score breakdown]
 AI AGENT
 OPEN SOURCE
@@ -1586,6 +1594,53 @@ Metaplex
 The hackathon shipped a proof-of-concept around static art, but the same template-and-customize pattern extends naturally to video (creators ship reusable VJ loops, buyers swap colors and audio), music (stems with creator-defined remix bounds), and in-game assets (skin templates that buyers personalize before equip). One concept, many media types.
 Miami Hack Week 2022 ↗ (https://www.miamihackweek.com/)
 More projects →
+
+---
+
+# Personal Finance Recap
+
+URL: https://bryantotty.com/projects/personal-finance-recap.html
+Updated: 2026-12-27
+Summary: How I built a local-first Hermes skill to reconcile spending across accounts, spot subscriptions and query a budget without sending raw statements to the model.
+
+← Back to Projects Hermes Agent / Python / SQLite
+
+## Personal Finance Recap
+I wanted to ask my AI assistant how much I actually spent without handing it my bank statements. The part that took the most work was deciding what to count.
+Try it · Fictional data Card payment Refund Business
+Net spending
+
+## One purchase, three records
+Say I buy a desk lamp online. The store has an order, the card has a charge, and my checking account shows a payment to the card. I want the receipt to tell me what I bought. I only want the charge to count as spending.
+The same issue comes up in a budget. If I move the lamp into business expenses, I have to take it out of household spending. Otherwise my spreadsheet tells me I saved less money just because I changed a label.
+
+## What I actually ask it
+My bank can tell me how much I spent with a particular card. That’s rarely the question I have. If I’m looking at groceries for the year, I want the total across accounts, including the food I ordered online.
+Then I’ll get curious about something smaller, like coffee. How much did I spend at cafés? Was it mostly one place? If the statement identifies the branch, I can compare locations. If it just lists the chain, that’s as far as I can go.
+Ask Hermes · Fictional data Groceries Coffee Supplements
+I use the same approach to price out my supplement routine. An order might include several months of supplies and a few unrelated items. I can match the relevant items locally, subtract any refunds I can tie to them and compare the yearly cost with what I’ve been buying lately. I don’t need to share a list of products to answer that question.
+
+## Which subscriptions am I still paying for?
+It’s easy to remember signing up for a service and forget which card I put it on. I like seeing the recurring charges next to each other. That way I can tell the difference between adding a new subscription and paying more for one I already had.
+Monthly charges · Fictional data
+Service Jan Feb Mar Apr May Jun Streaming Card A $12 $12 $12 $12 $12 $12 Storage Card B $5 $5 $5 $8 $8 $8 Design app Card A – – – $15 $15 $15 Total $17 $17 $17 $35 $35 $35 In April, storage went up by $3 and a new $15 charge appeared on a different card. Together they explain the $18 jump.
+A recurring charge is a lead. I still check what the service is and whether I use it before I decide to cancel.
+
+## What I let the agent see
+I built a skill for Hermes Agent. I can ask it questions like “Which subscriptions keep coming back?” or “Where does my budget disagree with the transactions?”
+Python reads the exports on my machine, drops identifying fields and scrubs descriptions. It checks for overlapping imports before saving the cleaned records in SQLite. If the file layout changes, the import stops so I can review it.
+Hermes requests a specific read-only report. The model sees that result, which can include amounts and cleaned merchant labels. It doesn’t need the original files to explain the numbers.
+
+## Where I still want a second look
+Two identical charges could be a billing mistake. They could also be two trips through the same toll booth. I’d rather review a possible duplicate than have an agent quietly erase a real expense.
+The tool also separates trades from everyday spending and compares the reports with a budget spreadsheet. It can explain money moving between accounts. To tell me what those accounts are worth today, it still needs balances.
+
+## Why I kept the spreadsheet
+I already had a budget I liked. What I didn’t have was an easy way to check it against several accounts without spending an afternoon sorting exports. Now I can ask which lines don’t match and start there.
+For the questions I care about, that saves me from paying for another finance app. The trade-off is maintenance. I still have to pull fresh exports and update the import rules when a bank changes its format.
+How I test the import rules I use made-up exports with overlapping dates, refunds, transfers and fake identifiers. I import them twice and check that the totals stay the same and the planted identifiers stay out of the reports.
+The interactive example above runs entirely in the browser. It illustrates the rules with fictional purchases and has no connection to the private database.
+← Back to Projects
 
 ---
 

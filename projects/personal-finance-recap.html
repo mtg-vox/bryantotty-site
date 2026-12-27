@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), interest-cohort=()" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google.com/g/collect https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io" />
+    <title>Personal Finance Recap - Bryan Totty</title>
+    <meta name="description" content="How I built a local-first Hermes skill to reconcile spending across accounts, spot subscriptions and query a budget without sending raw statements to the model.">
+    <meta property="og:title" content="Personal Finance Recap - Bryan Totty">
+    <meta property="og:description" content="How I built a local-first Hermes skill to reconcile spending across accounts, spot subscriptions and query a budget without sending raw statements to the model.">
+    <meta property="og:image" content="https://bryantotty.com/images/about/suite-square.jpg">
+    <meta property="og:type" content="article">
+    <link rel="canonical" href="https://bryantotty.com/projects/personal-finance-recap.html">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=b-20260430">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=b-20260430">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=b-20260430">
+    <link rel="stylesheet" href="/dist/tailwind.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css?v=20260509a">
+    <style>
+#pf{max-width:1110px;margin:auto;padding:112px 6% 80px;position:relative;font-family:Inter,Arial,sans-serif;color:#fafafa}#pf h1{font-size:clamp(44px,6vw,78px);letter-spacing:-.06em;line-height:1.02;font-weight:800;margin:18px 0 24px}#pf p{color:#c7c9ce;font-size:18px;line-height:1.65;max-width:68ch;margin:0 0 18px}#pf .tag{font: bold 12px/1.5 'JetBrains Mono',monospace;letter-spacing:.12em;color:#ff8796;text-transform:uppercase}#pf .demo{margin:38px 0 54px;border:2px solid #50565a;border-radius:14px;background:#101417;overflow:hidden;font-variant-numeric:tabular-nums}#pf .bar,#pf .line{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}#pf .bar{padding:18px 24px;background:#182024;border-bottom:1px solid #344146}#pf .bar .tag,#pf .result{color:#78ead0}#pf .controls{display:flex;gap:4px;flex-wrap:wrap}#pf button{padding:10px 14px;min-height:44px;border-radius:6px;color:#d1d8dc;font-size:15px;font-weight:600}#pf button[aria-pressed=true]{color:#081917;background:#86e6d2}#pf button:hover,#pf button:focus-visible{outline:2px solid white}#pf .board{display:grid;grid-template-columns:1.35fr 1fr}#pf .board>div{padding:clamp(18px,3vw,34px)}#pf .line{padding:15px 0;border-bottom:1px solid #323c40;font-size:16px}#pf .line small{display:block;color:#acb9c1;font-size:14px}#pf .answer{background:#121e20;border-left:1px solid #344146}#pf .result{font-size:48px;font-weight:700;letter-spacing:-.04em}#pf .answer p{font-size:16px;margin-bottom:0}#pf .track{height:10px;display:flex;gap:3px;margin:14px 0 20px}#pf .track span{background:#77e4cb;border-radius:2px}#pf .track span+span{background:repeating-linear-gradient(120deg,#3e5156 0 4px,#253338 4px 8px)}#pf .story{max-width:700px;margin:auto}#pf h2{font-weight:700;font-size:clamp(26px,4vw,35px);line-height:1.2;letter-spacing:-.035em;margin:40px 0 18px}#pf strong{color:white}#pf .return-link{margin-bottom:38px}#pf details{margin:32px 0;border-block:1px solid #484848;padding:18px 0}#pf summary{cursor:pointer;font-weight:600}#pf details p{margin:16px 0 0;font-size:16px}@media(max-width:770px){#pf .board{grid-template-columns:1fr}#pf .answer{border:0}#pf .bar{padding:14px}#pf button{padding:8px;font-size:14px}#pf .line{font-size:15px}#pf .controls{gap:2px}#pf p{font-size:17px}}
+#pf .sample{margin:28px 0 32px}#pf #response,#pf figcaption{padding:clamp(14px,3vw,26px)}#pf #response h3{font-size:21px;font-weight:600;line-height:1.35}#pf #response p,#pf figcaption{font-size:15px;line-height:1.6;color:#c0cbd0;margin:18px 0 0}#pf #response output{display:block;color:#86e6d2;font-size:30px;font-weight:700;margin:8px 0 18px}#pf .slice{display:flex;justify-content:space-between;gap:6px;font-size:15px}#pf .meter{height:7px;background:#29373b;margin:7px 0 15px;border-radius:3px;overflow:hidden}#pf .meter i{display:block;height:100%;background:#78ddca}#pf table{width:100%;font-size:clamp(12px,2vw,16px);text-align:center;border-collapse:collapse}#pf th,#pf td{padding:14px 1px;border-bottom:1px solid #324144}#pf th:first-child{text-align:left;padding-left:2%}#pf th small{display:block;font-weight:400;color:#adbdc6}#pf td.change{background:#214840;color:#91ffe4;font-weight:bold}#pf tbody tr:last-child{font-weight:bold;color:#86e6d2}#pf figcaption{margin:0}#pf #ask button{padding-inline:9px}@media(max-width:420px){#pf #ask button{font-size:13px;padding-inline:5px}#pf #ask .bar{padding-inline:8px}}</style>
+    <meta property="og:url" content="https://bryantotty.com/projects/personal-finance-recap.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Personal Finance Recap - Bryan Totty">
+    <meta name="twitter:description" content="How I built a local-first Hermes skill to reconcile spending across accounts, spot subscriptions and query a budget without sending raw statements to the model.">
+    <meta name="twitter:image" content="https://bryantotty.com/images/about/suite-square.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Personal Finance Recap","url":"https://bryantotty.com/projects/personal-finance-recap.html","programmingLanguage":"Python","description":"How I built a local-first Hermes skill to reconcile spending across accounts, spot subscriptions and query a budget without sending raw statements to the model.","image":"https://bryantotty.com/images/about/suite-square.jpg","creator":{"@type":"Person","name":"Bryan Totty","url":"https://bryantotty.com/about.html"}}</script>
+    <script defer src="/analytics.js"></script>
+    <!-- seo:breadcrumbs -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bryantotty.com/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://bryantotty.com/projects.html"},{"@type":"ListItem","position":3,"name":"Personal Finance Recap","item":"https://bryantotty.com/projects/personal-finance-recap.html"}]}</script>
+    <!-- /seo:breadcrumbs -->
+</head>
+<body class="projects-detail bg-dark text-white font-['Inter'] min-h-screen">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-xl font-black tracking-tighter"><span class="text-white">BRYAN</span><span class="text-glow">TOTTY</span></a>
+            <div class="hidden lg:flex gap-8 text-xs font-semibold tracking-[0.2em] uppercase">
+                <a href="/" class="text-white/50 hover:text-glow transition-colors">Home</a>
+                <a href="../about.html" class="text-white/50 hover:text-glow transition-colors">About</a>
+                <a href="../projects.html" class="text-white hover:text-glow transition-colors">Projects</a>
+                <a href="../creative.html" class="text-white/50 hover:text-glow transition-colors">Creative</a>
+                <a href="../consulting.html" class="text-white/50 hover:text-glow transition-colors">Consulting</a>
+                <a href="../speaking.html" class="text-white/50 hover:text-glow transition-colors">Speaking</a>
+                <a href="../blog.html" class="text-white/50 hover:text-glow transition-colors">Blog</a>
+                <a href="../contact.html" class="text-white/50 hover:text-glow transition-colors">Contact</a>
+            </div>
+            <button id="menu-btn" class="lg:hidden text-white" aria-label="Toggle menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-white/5 bg-dark/95 backdrop-blur-xl">
+            <div class="flex flex-col px-6 py-4 gap-4 text-xs font-semibold tracking-[0.2em] uppercase">
+                <a href="/" class="text-white/50">Home</a>
+                <a href="../about.html" class="text-white/50">About</a>
+                <a href="../projects.html" class="text-white">Projects</a>
+                <a href="../creative.html" class="text-white/50">Creative</a>
+                <a href="../consulting.html" class="text-white/50">Consulting</a>
+                <a href="../speaking.html" class="text-white/50">Speaking</a>
+                <a href="../blog.html" class="text-white/50">Blog</a>
+                <a href="../contact.html" class="text-white/50">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="pf"><a class="return-link" href="../projects.html#finance">← Back to Projects</a><div class="tag">Hermes Agent &nbsp; / &nbsp; Python &nbsp; / &nbsp; SQLite</div><h1>Personal Finance Recap</h1><p>I wanted to ask my AI assistant how much I actually spent without handing it my bank statements. The part that took the most work was deciding what to count.</p>
+<section class="demo" aria-label="Interactive spending example"><div class="bar"><span class="tag">Try it · Fictional data</span><div class="controls"><button aria-pressed="true">Card payment</button><button aria-pressed="false">Refund</button><button aria-pressed="false">Business</button></div></div><div class="board" aria-live="polite"><div><div class="tag" id="question"></div><div id="ledger"></div></div><div class="answer"><div class="tag" style="color:#90bfbb">Net spending</div><div class="result"></div><div class="track" aria-hidden="true"><span></span><span></span></div><p id="reason"></p></div></div></section>
+<div class="story"><h2>One purchase, three records</h2><p>Say I buy a desk lamp online. The store has an order, the card has a charge, and my checking account shows a payment to the card. I want the receipt to tell me what I bought. I only want the charge to count as spending.</p><p>The same issue comes up in a budget. If I move the lamp into business expenses, I have to take it out of household spending. Otherwise my spreadsheet tells me I saved less money just because I changed a label.</p>
+<h2>What I actually ask it</h2><p>My bank can tell me how much I spent with a particular card. That’s rarely the question I have. If I’m looking at groceries for the year, I want the total across accounts, including the food I ordered online.</p><p>Then I’ll get curious about something smaller, like coffee. How much did I spend at cafés? Was it mostly one place? If the statement identifies the branch, I can compare locations. If it just lists the chain, that’s as far as I can go.</p>
+<section class="demo sample" id="ask" aria-label="Example annual spending reports"><div class="bar"><span class="tag">Ask Hermes · Fictional data</span><div class="controls"><button aria-pressed="false">Groceries</button><button aria-pressed="false">Coffee</button><button aria-pressed="false">Supplements</button></div></div><div id="response" aria-live="polite"></div></section>
+<p>I use the same approach to price out my supplement routine. An order might include several months of supplies and a few unrelated items. I can match the relevant items locally, subtract any refunds I can tie to them and compare the yearly cost with what I’ve been buying lately. I don’t need to share a list of products to answer that question.</p>
+<h2>Which subscriptions am I still paying for?</h2><p>It’s easy to remember signing up for a service and forget which card I put it on. I like seeing the recurring charges next to each other. That way I can tell the difference between adding a new subscription and paying more for one I already had.</p>
+<figure class="demo sample" id="renew"><div class="bar"><span class="tag">Monthly charges · Fictional data</span></div><table><thead><tr><th scope="col">Service</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th><th scope="col">Apr</th><th scope="col">May</th><th scope="col">Jun</th></tr></thead><tbody><tr><th scope="row">Streaming<small>Card A</small></th><td class="">$12</td><td class="">$12</td><td class="">$12</td><td class="">$12</td><td class="">$12</td><td class="">$12</td></tr><tr><th scope="row">Storage<small>Card B</small></th><td class="">$5</td><td class="">$5</td><td class="">$5</td><td class="change">$8</td><td class="">$8</td><td class="">$8</td></tr><tr><th scope="row">Design app<small>Card A</small></th><td class="">–</td><td class="">–</td><td class="">–</td><td class="change">$15</td><td class="">$15</td><td class="">$15</td></tr><tr><th scope="row">Total</th><td>$17</td><td>$17</td><td>$17</td><td>$35</td><td>$35</td><td>$35</td></tr></tbody></table><figcaption>In April, storage went up by $3 and a new $15 charge appeared on a different card. Together they explain the $18 jump.</figcaption></figure>
+<p>A recurring charge is a lead. I still check what the service is and whether I use it before I decide to cancel.</p><h2>What I let the agent see</h2><p>I built a skill for Hermes Agent. I can ask it questions like <strong>“Which subscriptions keep coming back?”</strong> or <strong>“Where does my budget disagree with the transactions?”</strong></p><p>Python reads the exports on my machine, drops identifying fields and scrubs descriptions. It checks for overlapping imports before saving the cleaned records in SQLite. If the file layout changes, the import stops so I can review it.</p><p>Hermes requests a specific read-only report. The model sees that result, which can include amounts and cleaned merchant labels. It doesn’t need the original files to explain the numbers.</p>
+<h2>Where I still want a second look</h2><p>Two identical charges could be a billing mistake. They could also be two trips through the same toll booth. I’d rather review a possible duplicate than have an agent quietly erase a real expense.</p><p>The tool also separates trades from everyday spending and compares the reports with a budget spreadsheet. It can explain money moving between accounts. To tell me what those accounts are worth today, it still needs balances.</p>
+<h2>Why I kept the spreadsheet</h2><p>I already had a budget I liked. What I didn’t have was an easy way to check it against several accounts without spending an afternoon sorting exports. Now I can ask which lines don’t match and start there.</p><p>For the questions I care about, that saves me from paying for another finance app. The trade-off is maintenance. I still have to pull fresh exports and update the import rules when a bank changes its format.</p><details><summary>How I test the import rules</summary><p>I use made-up exports with overlapping dates, refunds, transfers and fake identifiers. I import them twice and check that the totals stay the same and the planted identifiers stay out of the reports.</p><p>The interactive example above runs entirely in the browser. It illustrates the rules with fictional purchases and has no connection to the private database.</p></details><a class="return-link" href="../projects.html#finance">← Back to Projects</a></div></main>
+<script>
+const cases=[['What did the lamp cost?', [['Desk lamp','Card purchase',96],['Online order','Explains the charge',96],['Payment to card','Transfer from checking',96]],96,'The order and the payment refer to the same purchase. Only the card charge counts.'],['What did I keep?', [['Desk lamp','Card purchase',96],['Light bulbs','Card purchase',18],['Partial refund','Credit for a scratch',-12]],102,'The credit reduces the total from $114 to $102. It doesn’t count as new income.'],['Did spending change?', [['Household','After moving the lamp',0],['Business supplies','Desk lamp',96],['Budget summary','Already includes supplies',96]],96,'The business total feeds the budget once. Moving the lamp changes its category, but the same $96 still comes out of savings.']];
+const root=document.querySelector('#pf'),buttons=root.querySelectorAll('.demo:first-of-type button');function show(i){let [q,rows,n,why]=cases[i];buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));root.querySelector('#question').textContent=q;root.querySelector('#ledger').innerHTML=rows.map(([a,b,v])=>`<div class="line"><div>${a}<small>${b}</small></div><b>${v<0?'−':''}$${Math.abs(v)}</b></div>`).join('');root.querySelector('.result').textContent='$'+n;root.querySelector('#reason').textContent=why;root.querySelector('.track span').style.flex=n;root.querySelector('.track span+span').style.flex=rows.reduce((s,r)=>s+Math.max(0,r[2]),0)-n;}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(0);
+const examples=[["Groceries", "How much did I spend on groceries this year?", {"Neighborhood market": 2250, "Warehouse club": 1230, "Online orders": 540}, "Mixed orders are the tricky part. If the receipt separates food from household supplies, I can split the charge instead of calling the whole order groceries."], ["Coffee", "Where did I spend the most on coffee this year?", {"Caf\u00e9 A \u00b7 Downtown": 216, "Caf\u00e9 A \u00b7 North Station": 144, "Caf\u00e9 B \u00b7 Waterfront": 96, "Branch unknown": 54}, "These are caf\u00e9 purchases. A card charge alone can\u2019t tell me whether I bought a coffee or lunch. I keep unidentified branches separate."], ["Supplements", "What did my supplement routine cost this year?", {"Everyday purchases": 312, "Occasional purchases": 126, "Bulk purchases": 84}, "This groups matched items by purchase pattern, after refunds. A bulk order can cover several months. Purchases alone don\u2019t tell me how quickly I used them."]];const choices=root.querySelectorAll('#ask button');function report(k){const [,title,items,note]=examples[k],vals=Object.values(items);choices.forEach((b,i)=>b.setAttribute('aria-pressed',k===i));root.querySelector('#response').innerHTML=`<h3>${title}</h3><output>$${vals.reduce((a,b)=>a+b).toLocaleString('en-US')} <small> / year</small></output>${Object.entries(items).map(([name,v])=>`<div class="slice"><span>${name}</span><b>$${v.toLocaleString('en-US')}</b></div><div class="meter"><i style="width:${v/Math.max(...vals)*100}%"></i></div>`).join('')}<p>${note}</p>`}choices.forEach((b,i)=>b.onclick=()=>report(i));report(1);
+</script><footer class="border-t border-white/5 py-10 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-white/30 tracking-wider">
+            <span class="font-['JetBrains_Mono']">&copy; 2026 BRYAN TOTTY</span>
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 uppercase">
+                <a href="/" class="hover:text-glow transition-colors">Home</a>
+                <a href="../about.html" class="hover:text-glow transition-colors">About</a>
+                <a href="../projects.html" class="hover:text-glow transition-colors">Projects</a>
+                <a href="../creative.html" class="hover:text-glow transition-colors">Creative</a>
+                <a href="../consulting.html" class="hover:text-glow transition-colors">Consulting</a>
+                <a href="../speaking.html" class="hover:text-glow transition-colors">Speaking</a>
+                <a href="../blog.html" class="hover:text-glow transition-colors">Blog</a>
+                <a href="../privacy.html" class="hover:text-glow transition-colors">Privacy</a>
+                <a href="../contact.html" class="hover:text-glow transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+</html>
