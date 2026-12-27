@@ -156,6 +156,14 @@ Selected work across AI agents , security , crypto , and hardware R&D , from For
 01 · Build Matrix
 
 ## Selected work, by the numbers.
+RELAX
+CONCENTRATE
+NIGHTCLUB
+AI AGENT
+SMART HOME
+
+### Philips Hue Scene Manager
+I asked Google Home for Relax and got 18 scenes. I built a local Hermes tool to check what ran and keep custom colors intact.
 SAMPLE REPORT Card purchase $96
 Card payment Transfer
 Net spending $96
@@ -1471,6 +1479,43 @@ Free and open source
 Clone the repo, run the fictional demo, then create your own private profile in a few minutes. Built by Bryan Totty.
 VIEW ON GITHUB (https://github.com/mtg-vox/housing-decision-agent)
 CONTACT BRYAN
+
+---
+
+# Philips Hue Scene Manager for Google Home
+
+URL: https://bryantotty.com/projects/hue-google-home.html
+Updated: 2026-12-27
+Summary: One Google Home request triggered 18 Philips Hue scenes. I built a local Hermes tool to check what ran, fix naming conflicts and preserve custom colors.
+
+← Back to Projects
+Philips Hue / Google Home / Hermes Agent
+
+## I asked for Relax. Google activated 18 scenes.
+“Hey Google, activate Relax on all lights.”
+The lights cycled through a bunch of colors. Some settled on Relax, others on Concentrate, and a few landed on a custom scene called Nightclub. So much for relaxing.
+I checked the scene timestamps on the Philips Hue Bridge. All 18 scenes had run in about three seconds. I could see what the bridge did, but I couldn’t see how Google interpreted the request.
+
+## One name, several different scenes
+In the Hue app, I’d pick a room and tap Relax. The room I’d already selected was part of that instruction. When I said “Relax” out loud, several rooms and a whole-home zone each had a scene with that name.
+Renaming the zone to “All Lights” didn’t solve it. What worked was putting the target in the scene name itself. I renamed the whole-home scene House Relax , asked Google to sync my devices, then said “Hey Google, activate House Relax.” The bridge showed one scene.
+Here’s the catch: the 18-scene incident happened after I’d cleaned up the names. I’d gone back to using the old phrase. The scene audit still passed.
+Compare the commands Relax on all lights House Relax Studio Concentrate House Nightclub
+Mixed scenes Overlapping commands can leave each light showing the last instruction it received.
+Browser simulation with fictional lights and colors. It illustrates the difference between the commands without contacting Google or a Hue Bridge.
+
+## Preserving the custom colors
+Relax and Concentrate were standard Hue presets. Nightclub was different. I’d assigned colors to individual lights, so copying a single color to a whole room would have lost the effect.
+I built Hue Scene Manager , a local Python tool for Hermes Agent. It reads the bridge’s room and zone assignments, checks for duplicate names and identifies missing scenes. To build a missing room scene, it takes only the instructions for that room’s lights from the whole-home scene. Each light keeps its own color and brightness.
+Before changing the setup, the tool shows me a plan and waits for approval. It saves a backup, applies the changes and reads the results back. I can also check which scenes ran right after a voice command.
+
+## When I want exactly one scene
+Google Home still handles voice commands. When I ask Hermes directly, it can skip Google and call the local Hue Bridge API. I tested both sides of the rule: House Nightclub activated one scene, and the tool refused a bare Relax rather than guessing.
+
+## When the lights came on by themselves
+A different problem showed up after power outages. Lights that had been off came back at full brightness. This time the answer was in the bulbs’ startup settings. I switched them from the safety default to Power Loss Recovery and verified that each reported its previous on/off state, brightness and color as the settings to restore. I haven’t tested a physical outage.
+Now when the lights do something unexpected, my first question is simple: Which scene did the bridge actually run? Sometimes the answer is eighteen. Sometimes it’s none.
+← Back to Projects
 
 ---
 

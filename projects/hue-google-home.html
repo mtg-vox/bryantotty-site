@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), interest-cohort=()" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google.com/g/collect https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io" />
+    <title>Philips Hue Scene Manager for Google Home - Bryan Totty</title>
+    <meta name="description" content="One Google Home request triggered 18 Philips Hue scenes. I built a local Hermes tool to check what ran, fix naming conflicts and preserve custom colors.">
+    <meta property="og:title" content="Philips Hue Scene Manager for Google Home - Bryan Totty">
+    <meta property="og:description" content="One Google Home request triggered 18 Philips Hue scenes. I built a local Hermes tool to check what ran, fix naming conflicts and preserve custom colors.">
+    <meta property="og:image" content="https://bryantotty.com/images/about/suite-square.jpg">
+    <meta property="og:type" content="article">
+    <link rel="canonical" href="https://bryantotty.com/projects/hue-google-home.html">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=b-20260430">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=b-20260430">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=b-20260430">
+    <link rel="stylesheet" href="/dist/tailwind.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css?v=20260509a">
+    <style>
+#hue{max-width:890px;margin:auto;padding:110px 6% 80px;position:relative;color:#fff}#hue h1{font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.05em;font-weight:800;text-wrap:balance}#hue p{font-size:18px;line-height:1.65;color:#ced0d6;margin:18px 0}#hue h2{font-size:27px;line-height:1.2;letter-spacing:-.03em;font-weight:700;margin:40px 0 12px}#hue .label{font:600 12px/1.5 monospace;letter-spacing:.1em;color:#ffd28a;margin:32px 0 14px;text-transform:uppercase}#hue figure{background:#141415;border:2px solid #ffffff52;border-radius:12px;padding:clamp(14px,3vw,28px);margin:28px 0}#hue button{padding:10px 14px;min-height:44px;border:1px solid #999;border-radius:30px;margin:6px 4px 6px 0;font-size:15px}#hue button[aria-pressed=true]{background:#ffda98;color:#171311;border-color:transparent}#hue button:is(:hover,:focus-visible){outline:2px solid white;outline-offset:2px}#hue .readout{margin:19px 0 14px;padding:22px 16px;border-radius:8px;background:#09090a}#hue .readout strong{font-size:23px;display:block;letter-spacing:-.03em}#hue .readout p{font-size:16px;margin:8px 0 0}#hue .lights{display:flex;gap:14px;margin:0 0 20px}#hue .lights i{height:12px;flex:1;background:var(--tone);border-radius:8px;box-shadow:0 0 16px color-mix(in srgb,var(--tone) 35%,transparent)}#hue figcaption{color:#bbb;font-size:14px}#hue fieldset{min-width:0}#hue legend{font-weight:600;margin-bottom:6px}#hue b{color:#fff}</style>
+    <meta property="og:url" content="https://bryantotty.com/projects/hue-google-home.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Philips Hue Scene Manager for Google Home - Bryan Totty">
+    <meta name="twitter:description" content="One Google Home request triggered 18 Philips Hue scenes. I built a local Hermes tool to check what ran, fix naming conflicts and preserve custom colors.">
+    <meta name="twitter:image" content="https://bryantotty.com/images/about/suite-square.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Philips Hue Scene Manager for Google Home","url":"https://bryantotty.com/projects/hue-google-home.html","programmingLanguage":"Python","description":"One Google Home request triggered 18 Philips Hue scenes. I built a local Hermes tool to check what ran, fix naming conflicts and preserve custom colors.","image":"https://bryantotty.com/images/about/suite-square.jpg","creator":{"@type":"Person","name":"Bryan Totty","url":"https://bryantotty.com/about.html"}}</script>
+    <script defer src="/analytics.js"></script>
+    <!-- seo:breadcrumbs -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bryantotty.com/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://bryantotty.com/projects.html"},{"@type":"ListItem","position":3,"name":"Philips Hue Scene Manager for Google Home","item":"https://bryantotty.com/projects/hue-google-home.html"}]}</script>
+    <!-- /seo:breadcrumbs -->
+</head>
+<body class="projects-detail bg-dark text-white font-['Inter'] min-h-screen">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="text-xl font-black tracking-tighter"><span class="text-white">BRYAN</span><span class="text-glow">TOTTY</span></a>
+            <div class="hidden lg:flex gap-8 text-xs font-semibold tracking-[0.2em] uppercase">
+                <a href="/" class="text-white/50 hover:text-glow transition-colors">Home</a>
+                <a href="../about.html" class="text-white/50 hover:text-glow transition-colors">About</a>
+                <a href="../projects.html" class="text-white hover:text-glow transition-colors">Projects</a>
+                <a href="../creative.html" class="text-white/50 hover:text-glow transition-colors">Creative</a>
+                <a href="../consulting.html" class="text-white/50 hover:text-glow transition-colors">Consulting</a>
+                <a href="../speaking.html" class="text-white/50 hover:text-glow transition-colors">Speaking</a>
+                <a href="../blog.html" class="text-white/50 hover:text-glow transition-colors">Blog</a>
+                <a href="../contact.html" class="text-white/50 hover:text-glow transition-colors">Contact</a>
+            </div>
+            <button id="menu-btn" class="lg:hidden text-white" aria-label="Toggle menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-white/5 bg-dark/95 backdrop-blur-xl">
+            <div class="flex flex-col px-6 py-4 gap-4 text-xs font-semibold tracking-[0.2em] uppercase">
+                <a href="/" class="text-white/50">Home</a>
+                <a href="../about.html" class="text-white/50">About</a>
+                <a href="../projects.html" class="text-white">Projects</a>
+                <a href="../creative.html" class="text-white/50">Creative</a>
+                <a href="../consulting.html" class="text-white/50">Consulting</a>
+                <a href="../speaking.html" class="text-white/50">Speaking</a>
+                <a href="../blog.html" class="text-white/50">Blog</a>
+                <a href="../contact.html" class="text-white/50">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="hue"><a class="return-link" href="../projects.html#hue-scenes">← Back to Projects</a>
+<div class="label">Philips Hue &nbsp; / &nbsp; Google Home &nbsp; / &nbsp; Hermes Agent</div>
+<h1>I asked for Relax. Google activated 18 scenes.</h1>
+<p>“Hey Google, activate Relax on all lights.”</p>
+<p>The lights cycled through a bunch of colors. Some settled on Relax, others on Concentrate, and a few landed on a custom scene called Nightclub. So much for relaxing.</p>
+<p>I checked the scene timestamps on the Philips Hue Bridge. All 18 scenes had run in about three seconds. I could see what the bridge did, but I couldn’t see how Google interpreted the request.</p>
+<h2>One name, several different scenes</h2>
+<p>In the Hue app, I’d pick a room and tap Relax. The room I’d already selected was part of that instruction. When I said “Relax” out loud, several rooms and a whole-home zone each had a scene with that name.</p>
+<p>Renaming the zone to “All Lights” didn’t solve it. What worked was putting the target in the <b>scene name</b> itself. I renamed the whole-home scene <b>House Relax</b>, asked Google to sync my devices, then said “Hey Google, activate House Relax.” The bridge showed one scene.</p>
+<p>Here’s the catch: the 18-scene incident happened <em>after</em> I’d cleaned up the names. I’d gone back to using the old phrase. The scene audit still passed.</p>
+<figure><fieldset><legend>Compare the commands</legend><button aria-pressed="true">Relax on all lights</button><button aria-pressed="false">House Relax</button><button aria-pressed="false">Studio Concentrate</button><button aria-pressed="false">House Nightclub</button></fieldset>
+<div class="readout" aria-live="polite"><div class="lights" aria-hidden="true"><i style="--tone:#ffd28a"></i><i style="--tone:#c6ebff"></i><i style="--tone:#ee72cd"></i></div><strong id="result">Mixed scenes</strong><p id="detail">Overlapping commands can leave each light showing the last instruction it received.</p></div><figcaption>Browser simulation with fictional lights and colors. It illustrates the difference between the commands without contacting Google or a Hue Bridge.</figcaption></figure>
+<h2>Preserving the custom colors</h2>
+<p>Relax and Concentrate were standard Hue presets. Nightclub was different. I’d assigned colors to individual lights, so copying a single color to a whole room would have lost the effect.</p>
+<p>I built <b>Hue Scene Manager</b>, a local Python tool for Hermes Agent. It reads the bridge’s room and zone assignments, checks for duplicate names and identifies missing scenes. To build a missing room scene, it takes only the instructions for that room’s lights from the whole-home scene. Each light keeps its own color and brightness.</p>
+<p>Before changing the setup, the tool shows me a plan and waits for approval. It saves a backup, applies the changes and reads the results back. I can also check which scenes ran right after a voice command.</p>
+<h2>When I want exactly one scene</h2>
+<p>Google Home still handles voice commands. When I ask Hermes directly, it can skip Google and call the local Hue Bridge API. I tested both sides of the rule: <b>House Nightclub</b> activated one scene, and the tool refused a bare <b>Relax</b> rather than guessing.</p>
+<h2>When the lights came on by themselves</h2>
+<p>A different problem showed up after power outages. Lights that had been off came back at full brightness. This time the answer was in the bulbs’ startup settings. I switched them from the safety default to Power Loss Recovery and verified that each reported its previous on/off state, brightness and color as the settings to restore. I haven’t tested a physical outage.</p>
+<p>Now when the lights do something unexpected, my first question is simple: <b>Which scene did the bridge actually run?</b> Sometimes the answer is eighteen. Sometimes it’s none.</p>
+<a class="return-link" href="../projects.html#hue-scenes">← Back to Projects</a></main>
+<script>(()=>{const buttons=document.querySelectorAll('#hue button'),bars=document.querySelectorAll('.lights i'),a='#ffd28a',b='#c6ebff',c='#ee72cd',rows=[['Mixed scenes',document.querySelector('#detail').textContent,a,b,c],['House Relax','One whole-home scene sets every example light to warm white.',a,a,a],['Studio Concentrate','Starting from House Relax, only the studio light changes to cool white.',a,b,a],['House Nightclub','One custom scene assigns a different color to each light.',c,'#966bff','#57dfdb']];buttons.forEach((el,i)=>el.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===el)));const [title,detail,...colors]=rows[i];document.querySelector('#result').textContent=title;document.querySelector('#detail').textContent=detail;bars.forEach((bar,j)=>bar.style.setProperty('--tone',colors[j]))})})();</script><footer class="border-t border-white/5 py-10 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-white/30 tracking-wider">
+            <span class="font-['JetBrains_Mono']">&copy; 2026 BRYAN TOTTY</span>
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 uppercase">
+                <a href="/" class="hover:text-glow transition-colors">Home</a>
+                <a href="../about.html" class="hover:text-glow transition-colors">About</a>
+                <a href="../projects.html" class="hover:text-glow transition-colors">Projects</a>
+                <a href="../creative.html" class="hover:text-glow transition-colors">Creative</a>
+                <a href="../consulting.html" class="hover:text-glow transition-colors">Consulting</a>
+                <a href="../speaking.html" class="hover:text-glow transition-colors">Speaking</a>
+                <a href="../blog.html" class="hover:text-glow transition-colors">Blog</a>
+                <a href="../privacy.html" class="hover:text-glow transition-colors">Privacy</a>
+                <a href="../contact.html" class="hover:text-glow transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+</html>
