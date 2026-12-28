@@ -6,6 +6,8 @@ A portfolio and hub covering technology (cloud security engineering), markets (t
 
 ## SEO and AI search
 
+Social previews: link each post from its section listing using `href="projects/slug.html"` or `href="blog/slug.html"`. The SEO build uses the card’s JPEG/PNG `<img src>` for Open Graph and X. For CSS, SVG, WebP or AVIF cards, export the same visual to PNG/JPEG and put `data-share-image="images/projects/slug/social.png"` (or the corresponding blog path) on the card link. Keep exports in sync when changing artwork. The homepage keeps the suit portrait. Run `npm run seo:check` before publishing; GitHub Pages serves the committed HTML directly.
+
 Run `npm run seo` after adding or editing any page. It reads the HTML pages and regenerates
 `sitemap.xml`, `llms.txt`, `llms-full.txt`, `feed.xml`, and breadcrumb JSON-LD, then fails if any
 page is missing a title, description, canonical, Open Graph tags, valid JSON-LD, or image alt/size.

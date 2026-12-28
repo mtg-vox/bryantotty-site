@@ -65,6 +65,30 @@ function mainText(html) {
     .join('\n').replace(/\n(## |### )/g, '\n\n$1').trim();
 }
 
+// The listing card owns the share image. Non-raster cards declare a static export.
+function shareImage(p) {
+  if (p.file === 'index.html') return `${SITE}/images/about/suite-square.jpg`;
+  if (!p.section) return null;
+  const links = read(SECTIONS[p.section].index).match(/<a\s[^>]*>[\s\S]*?<\/a>/gi) || [];
+  const card = links.find(a => a.split('>')[0].includes(`href="${p.file}"`));
+  const src = card?.match(/\sdata-share-image="([^"]+)"/i)?.[1]
+    || card?.match(/<img\b[^>]*?\ssrc="([^"]+)"/i)?.[1];
+  if (!src?.startsWith(`images/${p.section}/`) || !/^images\/[\w./-]+\.(png|jpe?g)$/i.test(src) || src.includes('..'))
+    throw new Error(`${p.file}: provide a listing card with a JPEG/PNG src or data-share-image export`);
+  return `${SITE}/${src}`;
+}
+
+function syncShareTags(p, html) {
+  const url = shareImage(p);
+  if (!url) return html;
+  for (const [attr, key] of [['property', 'og:image'], ['name', 'twitter:image']]) {
+    const tag = `<meta ${attr}="${key}" content="${url}">`;
+    const pattern = new RegExp(`<meta\\s[^>]*?${attr}="${key}"[^>]*>`, 'i');
+    html = pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `    ${tag}\n</head>`);
+  }
+  return html;
+}
+
 function collectPages() {
   const files = [...CORE];
   for (const dir of Object.keys(SECTIONS)) {
@@ -140,6 +164,9 @@ function validate(pages) {
     if (!/<html lang="/.test(p.html)) e('missing <html lang>');
     for (const k of ['og:title', 'og:description', 'og:image', 'og:url', 'og:type']) if (!meta(p.html, 'property', k)) e(`missing ${k}`);
     if (!meta(p.html, 'name', 'twitter:card')) e('missing twitter:card');
+    const expected = shareImage(p);
+    if (expected && (p.ogImage !== expected || meta(p.html, 'name', 'twitter:image') !== expected))
+      e('share images do not match the homepage portrait or listing card; run npm run seo');
     if (p.ogImage && p.ogImage.startsWith(SITE)) {
       const local = p.ogImage.slice(SITE.length + 1).split('?')[0];
       if (!existsSync(join(ROOT, local))) e(`og:image file not found: ${local}`);
@@ -241,7 +268,7 @@ ${items.join('\n')}
 let pages = collectPages();
 if (!CHECK_ONLY) {
   for (const p of pages) {
-    let html = injectBreadcrumbs(p);
+    let html = syncShareTags(p, injectBreadcrumbs(p));
     if (p.section === 'blog' || p.file === 'blog.html') html = ensureFeedLink(html);
     if (html !== p.html) writeFileSync(join(ROOT, p.file), html);
   }
