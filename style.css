@@ -213,6 +213,44 @@ main, section, footer, nav {
     background: rgba(200, 16, 46, 0.05);
 }
 
+/* --- Professional profile buttons --- */
+.social-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 150px;
+    padding: 10px 20px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    border: 2px solid var(--box-line);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-btn svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.social-btn:hover,
+.social-btn:focus-visible {
+    border-color: rgba(200, 16, 46, 0.9);
+    color: white;
+    background: rgba(200, 16, 46, 0.05);
+}
+
 /* --- Hero Image --- */
 .hero-image-wrapper {
     position: relative;
@@ -442,7 +480,8 @@ main, section, footer, nav {
         justify-content: center;
     }
 
-    .hero-pills-row {
+    .hero-pills-row,
+    .social-row {
         justify-content: center;
     }
 
